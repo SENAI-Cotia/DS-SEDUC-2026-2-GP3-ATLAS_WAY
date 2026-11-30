@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #3A1238;
+}
+
+
+header {
+  background-color: #ffffff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #d0c3df;
+}
+
+header a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #3A1238;
+}
+
+.filtros .maquiagem{
+    background-color: #3A1238;
+    color: #ffffff;
+}
+
+header img {
+  width: 350px; 
+  height: auto;
+  object-fit: contain;
+}
+
+
+header nav {
+  display: flex;
+  gap: 25px;
+}
+
+header nav a {
+  text-decoration: none;
+  color: #3A1238;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 12px;
+}
+
+header nav a.ativo {
+  background-color: #b5e3e8;
+}
+
+
+header div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+header input {
+  padding: 8px 12px;
+  border: 1px solid #8c6d8b;
+  border-radius: 8px;
+}
+
+button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+
+main {
+  max-width: 1350px;
+  margin: 30px auto;
+  padding: 0 35px;
+}
+
+main h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+/* Botões de filtro */
+.filtros {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.filtros button {
+  padding: 8px 18px;
+  border: 1px solid #3A1238;
+  background-color: #ffffff;
+  color: #3A1238;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+
+.filtros button:hover {
+  background-color: #3A1238;
+  color: #ffffff;
+}
+
+
+.secao {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.buneco {
+  width: 275px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 1px solid #3A1238;
+  padding: 15px;
+  text-align: left;
+}
+
+.buneco img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  border-radius: 4px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+
+img.rosa {
+  background-color: #f9d8d8;
+}
+
+img.roxa {
+  background-color: #d5c7e0;
+}
+
+img.azul {
+  background-color: #b4e2e5;
+}
+
+
+.buneco h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.buneco p {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.buneco button {
+  width: 100%;
+  background-color: #3A1238;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
