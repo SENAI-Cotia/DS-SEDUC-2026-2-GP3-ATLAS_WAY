@@ -98,7 +98,7 @@ nav .conta {
 .card {
     border: 1px solid #D0C3DF;
     border-radius: 12px;
-    flex: 1;
+    flex: 1; 
     overflow: hidden;
     background: #FFFFFF;
     transition: 0.3s;
