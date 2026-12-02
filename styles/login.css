@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background-color: white;
+}
+
+img {
+    width: 38%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+
+
+header {
+    width: 62%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: white;
+}
+
+section {
+    width: 100%;
+    max-width: 420px;
+}
+
+
+h1 {
+    color: #40113f;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 13px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+br {
+    display: none;
+}
+
+
+section > div:first-of-type,
+.form-control {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 18px;
+}
+
+label {
+    color: #40113f;
+    font-size: 13px;
+}
+
+section > div input[type="text"],
+.form-control input {
+    width: 100%;
+    height: 42px;
+    padding: 10px 15px;
+    border: 1px solid #d9c5e6;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #40113f;
+}
+
+
+.memanterconectado {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 20px;
+}
+
+.memanterconectado input {
+    width: 15px;
+    height: 15px;
+}
+
+.memanterconectado label {
+    color: #333;
+    font-size: 12px;
+}
+
+
+button {
+    width: 100%;
+    height: 45px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+
+button:first-of-type {
+    background-color: #40113f;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+button:first-of-type:hover {
+    background-color: #572052;
+}
+
+
+button:last-of-type {
+    background-color: white;
+    color: #333;
+    border: 1px solid #999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+button img {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+}
