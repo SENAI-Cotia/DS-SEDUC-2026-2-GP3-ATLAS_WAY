@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    color: #351333;
+    font-family: Arial, sans-serif;
+}
+.topo {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 8px 12px;
+    border-bottom: 1px solid #d7c6df;
+}
+.logo { width: 95px; }
+.topo nav { display: flex; gap: 18px; }
+.topo a { color: #351333; text-decoration: none; font-size: 9px; }
+.icones { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.busca { padding: 3px 6px; border: 1px solid #bca8c5; border-radius: 12px; font-size: 9px; }
+.busca input { width: 75px; border: 0; font-size: 7px; }
+.carrinho-icone { padding: 5px 7px; border-radius: 50%; background: #aee4e8; }
+main { padding: 16px; }
+main h1 { margin: 0 0 12px; font-size: 16px; }
+.conteudo { display: flex; align-items: flex-start; gap: 8px; }
+.produtos { flex: 1; min-width: 0; }
+.produto {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 62px;
+    padding: 6px 0;
+    border-bottom: 1px solid #bca8c5;
+}
+.produto img { width: 48px; height: 52px; object-fit: contain; border: 1px solid #bca8c5; border-radius: 5px; background: #fde1e6; }
+.descricao { flex: 1; min-width: 0; }
+.produto h2 { margin: 0 0 3px; font-size: 8px; }
+.produto p { margin: 0; font-size: 6px; line-height: 1.4; }
+.quantidade { padding: 3px 6px; border: 1px solid #bca8c5; border-radius: 10px; background: white; font-size: 7px; }
+.produto strong { width: 48px; text-align: right; font-size: 7px; }
+.resumo { width: 152px; padding: 9px; border-radius: 8px; background: #fde1e6; }
+.resumo h2 { margin: 0 0 8px; font-size: 11px; }
+.resumo p { display: flex; justify-content: space-between; margin: 6px 0; font-size: 8px; }
+.resumo .total { padding-top: 5px; border-top: 1px solid #bca8c5; font-size: 10px; }
+.resumo input { width: 100%; padding: 4px; border: 1px solid #bca8c5; border-radius: 4px; font-size: 7px; }
+.finalizar { width: 100%; margin-top: 7px; padding: 5px; border: 0; border-radius: 4px; background: #351333; color: white; font-size: 7px; }
+@media (max-width: 420px) {
+    .topo { gap: 8px; }
+    .logo { width: 75px; }
+    .topo nav { gap: 7px; }
+    .icones { gap: 6px; }
+    main { padding: 12px 8px; }
+    .conteudo { flex-direction: column; }
+    .resumo { width: 100%; }
+}
