@@ -20,8 +20,13 @@ img {
     border: none;
 }
 
-.senha a:hover {
-    color: #7c2575;
+.senha {
+    font-size: 10px;
+}
+
+.senha a {
+    text-decoration: underline;
+    text-decoration-color: #7c2575;
 }
 
 header {
