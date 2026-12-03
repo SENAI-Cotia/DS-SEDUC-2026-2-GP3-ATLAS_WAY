@@ -1,7 +1,6 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
     font-family: "Poppins", sans-serif;
 }
 
@@ -20,17 +19,17 @@ img {
     border: none;
 }
 
+
 header {
-    width: 64%;
-    min-height: 100vh;
-    margin-left: 36%;
+    left: 26%;
+    width: 74%;
+    height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 50px;
 }
-
 h1 {
     width: 100%;
     max-width: 450px;
@@ -39,16 +38,16 @@ h1 {
     margin-bottom: 25px;
 }
 
-br {
-    display: none;
-}
-
 .form-control {
     width: 100%;
     max-width: 450px;
     display: flex;
     flex-direction: column;
     gap: 10px;
+}
+
+br {
+    display: none;
 }
 
 label {
