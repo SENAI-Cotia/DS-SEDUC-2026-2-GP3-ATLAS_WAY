@@ -2,7 +2,6 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
     font-family: "Poppins", sans-serif;
 }
 
@@ -21,6 +20,9 @@ img {
     border: none;
 }
 
+.senha a:hover {
+    color: #7c2575;
+}
 
 header {
     width: 68%;
@@ -31,6 +33,7 @@ header {
     align-items: center;
     padding: 50px;
 }
+
 
 section {
     width: 100%;
@@ -51,7 +54,7 @@ p {
 }
 
 br {
-    display: none;
+    display:none;
 }
 
 
