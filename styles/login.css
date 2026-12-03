@@ -86,6 +86,7 @@ input[type="password"] {
 }
 
 
+
 .memanterconectado {
     display: flex;
     align-items: center;
@@ -101,6 +102,19 @@ input[type="password"] {
 .memanterconectado label {
     color: #333;
     font-size: 12px;
+}
+
+.senha {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -20px;
+    margin-bottom: 15px;
+    font-size: 12px;
+}
+
+.senha a {
+    color: #40113f;
+    text-decoration: underline;
 }
 
 
