@@ -386,7 +386,7 @@ td {
 .cardRoxo {
     border:2px solid #3A1238;
     border-radius: 12px;
-    background: #D0C3DF;
+    background: #FDE8E5;
     width: 160px;
     height: 220px;
 }
@@ -406,8 +406,8 @@ button {
 
 .LamemRoxo {
     border:1px solid #3A1238;
-    background: #D0C3DF;
-    width: 160px;
+    background: #AEE4E8;
+    width: 200px;
     height: 220px;
     border-radius: 12px;
 }
@@ -420,7 +420,7 @@ button {
 .cardAzul {
     border:1px solid #3A1238;
     background:#AEE4E8 ;
-    width: 160px;
+    width: 200px;
     height: 220px;
     border-radius: 12px;
 }
@@ -431,15 +431,22 @@ button {
 
 .cardPele {
     border:1px solid #3A1238;
-    background: #FDE8E5;
-    width: 160px;
+    background: #D0C3DF;
+    width: 200px;
     height: 220px;
     border-radius: 12px;
+   
+}
+
+img{
+
+    align-items: center;
 }
 
 .tonico {
     margin-top: 25px;
     text-align: center;
+     align-items: center;
 }
 
 .endereco {
