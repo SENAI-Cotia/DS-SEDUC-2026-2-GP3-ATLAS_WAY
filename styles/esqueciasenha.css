@@ -26,19 +26,16 @@ header {
     height: 100vh;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
     padding: 50px;
-    gap:10px
 }
-section {
-    width: 100%;
-    max-width: 500px;
-    transform: translateX(-40px);
-}
-
 h1 {
+    width: 100%;
+    max-width: 450px;
     color: #40113f;
     font-size: 25px;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
 .form-control {
