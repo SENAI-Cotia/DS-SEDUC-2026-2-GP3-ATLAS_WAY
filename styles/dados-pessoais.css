@@ -386,7 +386,7 @@ td {
 .cardRoxo {
     border:2px solid #3A1238;
     border-radius: 12px;
-    background: #FDE8E5 ;
+    background: #D0C3DF;
     width: 160px;
     height: 220px;
 
@@ -398,7 +398,6 @@ td {
     height: 90px;
     object-fit: contain;
     margin: 10px auto 15px auto;
-    background: transparent;
 }
 
 .serum {
