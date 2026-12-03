@@ -1,7 +1,175 @@
 * {
     box-sizing: border-box;
+<<<<<<< HEAD
     margin: 0;
     padding: 0;
+=======
+}
+
+body {
+    margin: 0;
+    color: #351333;
+    font-family: Arial, sans-serif;
+}
+
+.topo {
+    display: flex;
+    align-items: center;
+    height: 56px;
+    padding: 8px 18px;
+    border-bottom: 1px solid #d9c8df;
+}
+
+.logo { 
+    width: 100px;
+    margin-right: 35px;
+     }
+.Atendimento { 
+    display: flex;
+    align-items: center; 
+    gap: 18px; 
+}
+.Atendimento h3 { 
+    margin: 0; 
+    font-size: 10px; 
+    font-weight: normal;
+}
+.Atendimento h3:last-child { 
+    padding: 6px 10px; 
+    border-radius: 20px; 
+    background: #aee4e8; 
+}
+
+main {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+main input {
+    width: 95px;
+    padding: 4px;
+    border: 1px solid #bca8c5;
+    border-radius: 12px;
+    font-size: 8px;
+}
+
+a { 
+    color: #351333; 
+    text-decoration: none; 
+}
+.Titulo { 
+    padding: 12px; 
+    text-align: center; 
+    background: #fdebe5; 
+}
+.Titulo h2 { 
+    display: inline-block; 
+    margin: 0; font-size: 16px; 
+    font-weight: normal; 
+    white-space: nowrap; 
+}
+.Titulo .Ajuda { 
+    padding: 3px 12px;
+    border-radius: 8px; 
+    background: #aee4e8; 
+}
+.Titulo p {
+     margin: 5px 0;
+     font-size: 9px; 
+    }
+.Titulo input {
+     width: 175px; 
+     padding: 5px; 
+     border: 1px solid #bca8c5; 
+     border-radius: 4px; 
+     font-size: 8px;
+     }
+
+h1 {
+     margin: 16px 26px 10px; 
+     color: #351333; 
+     font-size: 13px;
+      font-weight: 500;
+     }
+.card {
+    display: inline-block;
+    width: 29%;
+    min-height: 72px;
+    margin: 0 1.5%;
+    padding: 10px;
+    vertical-align: top;
+    border: 1px solid #aa91b5;
+    border-radius: 8px;
+    background: #fdebe5;
+}
+.card:nth-of-type(2) {
+     background: #aee4e8;
+     }
+.card:nth-of-type(3) { 
+    background: #d7c6df;
+ }
+.card p, .meio p, #card p, .card h1 { 
+    margin: 0; 
+    font-size: 8px;
+    }
+
+.meio {
+    margin: 0 22px;
+}
+
+.meio > .meio {
+    margin: 12px 0;
+    padding: 9px;
+    border: 1px solid #dfd1e6;
+    border-radius: 9px;
+    box-shadow: 0 2px 1px #e6d9eb;
+}
+.meio h4 { 
+    margin: 0 0 4px; 
+    font-size: 9px; 
+    font-weight: normal; 
+}
+.final { 
+    padding: 8px; 
+    text-align: center; 
+    background: #e4d1e8;
+ }
+.final h1 { 
+    margin: 0 0 8px;
+ }
+#card {
+    display: inline-block;
+    width: 145px;
+    min-height: 72px;
+    margin: 0 7px;
+    padding: 14px;
+    text-align: left;
+    border: 1px solid #9a7ca2;
+    border-radius: 8px;
+    background: white;
+}
+#card h1 {
+     margin: 0 0 5px;
+      font-size: 8px; 
+    }
+#card b { 
+    font-size: 8px; 
+}
+@media (max-width: 430px) 
+{
+    .logo { width: 80px; margin-right: 15px; }
+    .Atendimento { gap: 8px; }
+    main { right: 8px; gap: 6px; }
+    main input { width: 75px; }
+}
+
+body{
+    background-color: #ffffff;
+>>>>>>> origin/main
 }
 
 :root {
