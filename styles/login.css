@@ -2,7 +2,6 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
     font-family: "Poppins", sans-serif;
 }
 
@@ -18,23 +17,40 @@ img {
     object-fit: contain;
     object-position: left center;
     display: block;
-    border: none;
+    border: 1px;
 }
 
+.senha {
+    text-align: right;
+    margin-top: -25px;
+    margin-bottom: 20px;
+}
+
+.senha a {
+    color: #40113f;
+    font-size: 12px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.senha a:hover {
+    color: #7c2575;
+}
 
 header {
-    width: 68%;
+    width: 64%;
     height: 100vh;
     background-color: white;
     display: flex;
     justify-content: center;
-    align-items: center;
-    padding: 50px;
+    align-items: flex-start;
+    padding: 60px 50px;
 }
+
 
 section {
     width: 100%;
-    max-width: 500px;
+    max-width: 450px;
     transform: translateX(-40px);
 }
 
@@ -51,14 +67,15 @@ p {
 }
 
 br {
-    display: none;
+    display:none;
 }
 
 
 .form-control {
     display: flex;
     flex-direction: column;
-    gap: 7px;
+    gap: 2px;
+    margin-top: 8px;
     margin-bottom: 15px;
 }
 
@@ -70,10 +87,10 @@ label {
 input[type="text"],
 input[type="password"] {
     width: 100%;
-    height: 42px;
-    padding: 10px;
+    height: 48px;
+    padding: 10px 15px;
     border: 1px solid #d9c5e6;
-    border-radius: 6px;
+    border-radius: 8px;
     outline: none;
 }
 
@@ -102,7 +119,7 @@ button {
     margin-top: 15px;
     background-color: #40113f;
     color: white;
-    border: none;
+    border:2px ;
     border-radius: 6px;
     font-size: 14px;
     font-weight: bold;
