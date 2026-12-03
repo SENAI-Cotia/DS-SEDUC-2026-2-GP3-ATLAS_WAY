@@ -45,7 +45,7 @@ h4 {
     padding: 15px;
 }
 
-.product-description {
+.descriçao-produto {
  float: left;
   width: 63%;
   padding: 25px;
@@ -53,19 +53,19 @@ h4 {
   border: 1px solid #b49bb1;
   border-radius: 12px;
 }
-.product-description img {
+.descriçao-produto img {
   float: left;
   margin-right: 25px;
   margin-bottom: 10px;
   border-radius: 12px;
 }
 
-.product-description p {
+.descriçao-produto p {
   font-size: 14px;
   margin: 14px;
 }
     
-.total-price {
+.preço-total {
   float: left;
   width: 34%;
   margin-left: 3%;
@@ -75,17 +75,17 @@ h4 {
   border-radius: 12px;
 }
 
-.total-price h2 {
+.preço-total h2 {
   font-size: 19px;
   margin-bottom: 15px;
 }
 
-.total-price p {
+.preço-total p {
   font-size: 14px;
   margin: 16px 0;
 }
 
-.total-price hr {
+.preço-total hr {
   height: 1px;
   border: 1px solid #b49bb1;
   margin: 20px 0;
