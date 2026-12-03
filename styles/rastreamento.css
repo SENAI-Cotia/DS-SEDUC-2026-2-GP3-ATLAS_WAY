@@ -1,8 +1,8 @@
-    body {
-        margin: 0 auto;
-        padding: 20px 40px;
-        font-family: Arial, sans-serif;
-    }
+body {
+    margin: 0 auto;
+    padding: 20px 40px;
+    font-family: "Poppins", sans-serif;
+}
 
     img[alt="Imagem de rastreio"] {
         display: block;
