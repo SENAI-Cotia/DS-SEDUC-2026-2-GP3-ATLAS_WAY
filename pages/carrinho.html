@@ -1,90 +1,87 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../styles/carrinho-isa.css">
-    <title>Configuração</title>
+    <title>Seu carrinho</title>
+    <link rel="stylesheet" href="../styles/carrinho.css">
 </head>
 <body>
-   <header>
-  
-      <img src="../img/logo.png" alt="">
- 
-      <h4>Configurações</h4>
-      <h4>Dados Pessoais</h4>
-      <h4>Sair da conta</h4>
+    <header class="topo">
+        <img class="logo" src="../img/logo.png" alt="Logo Atlasway">
 
-       <div class="header-actions">
+        <nav class="menu">
+            <a href="#">Sugestões</a>
+            <a href="#">Principais Produtos</a>
+        </nav>
 
-      <div class="search-bar">
-        <span class="icon-search">🔍</span>
-        <input type="text" id="productSearch" placeholder="digite o Produto">
-      </div>
-
-      <button class="icon-btn" title="Configurações">⚙️</button>
-      <button class="icon-btn" title="Perfil">👤</button>
-      <button class="icon-btn" title="Carrinho">🛒</button>
-    </div>
+        <div class="icones">
+            <label class="busca">
+                <span aria-hidden="true">🔍</span>
+                <input type="text" placeholder="Buscar produto" aria-label="Buscar produto">
+            </label>
+            <a class="icone" href="#" aria-label="Minha conta">👤</a>
+            <a class="icone carrinho-icone" href="#" aria-label="Carrinho">🛒</a>
+        </div>
     </header>
-    
-  <nav class="menu">
-    <a href="#">Sugestões</a>
-    <a href="#">Principais Produtos</a>
-  </nav>
 
-   <main>
-    <h2>Seu carrinho</h2>
+    <main>
+        <h1>Seu carrinho</h1>
 
-    <div class="produto">
-      <img src="../img/fone-bluetooth.png" alt="Fone Bluetooth">
-      <h3>Fone Bluetooth</h3>
-      <p>Leve, compacto e com acabamento rosa delicado,</p>
-        <p>o Fone Bluetooth une estilo e praticidade.</p>
-        <p>Conecta sem fios, acompanha você do trabalho à academia </p>
-         <p> e vem com estojo de carregamento que cabe no bolso.</p>
-          <p> É o acessório ideal para quem quer som </p>
-          <p>de qualidade sem abrir mão do visual.</p>
-      <button>+</button> 1 <button>-</button>
-      <p>R$ 199,90</p>
-    </div>
+        <div class="conteudo">
+            <section class="produtos" aria-label="Produtos no carrinho">
+                <article class="produto">
+                    <img src="../img/fone-bluetooth.png" alt="Fone Bluetooth rosa">
+                    <div class="descricao">
+                        <h2>Fone Bluetooth</h2>
+                        <p>Leve, compacto e com estojo de carregamento. Ideal para ouvir suas músicas em qualquer lugar.</p>
+                    </div>
+                    <div class="quantidade" aria-label="Quantidade: 1">
+                        <span>-</span>
+                        <span>1</span>
+                        <span>+</span>
+                    </div>
+                    <strong>R$ 199,90</strong>
+                </article>
 
-        <div class="produto">
-      <img src="../img/garrafa-termica.png" alt="Garrafa Térmica">
-      <h3>Garrafa Térmica</h3>
-      <p>Mantenha suas bebidas na temperatura certa o dia todo.</p>
-        <p>A Garrafa Térmica tem design moderno, tom rosa </p>
-        <p> suave e tampa metálica elegante. É prática para levar </p>
-         <p>na bolsa, na mochila ou na mesa do escritório, e ajuda </p>
-          <p> você a se hidratar com muito mais charme.</p>
-      <button>+</button> 1 <button>-</button>
-      <p>R$ 49,90</p>
-    </div>
+                <article class="produto">
+                    <img src="../img/garrafa-termica.png" alt="Garrafa térmica rosa">
+                    <div class="descricao">
+                        <h2>Garrafa Térmica</h2>
+                        <p>Uma garrafa prática e bonita para manter sua bebida na temperatura certa durante o dia.</p>
+                    </div>
+                    <div class="quantidade" aria-label="Quantidade: 1">
+                        <span>-</span>
+                        <span>1</span>
+                        <span>+</span>
+                    </div>
+                    <strong>R$ 49,90</strong>
+                </article>
 
+                <article class="produto">
+                    <img src="../img/serum-facial.png" alt="Sérum facial">
+                    <div class="descricao">
+                        <h2>Sérum Facial Glow</h2>
+                        <p>Um sérum leve para deixar sua rotina de cuidados com a pele ainda mais especial.</p>
+                    </div>
+                    <div class="quantidade" aria-label="Quantidade: 1">
+                        <span>-</span>
+                        <span>1</span>
+                        <span>+</span>
+                    </div>
+                    <strong>R$ 79,90</strong>
+                </article>
+            </section>
 
-        <div class="serum-facial">
-      <img src="../img/serum-facial.png" alt="Serum Facial">
-      <h3>Serum Facial</h3>
-      <p> Um toque de luminosidade na sua rotina de skincare. </p>
-        <p>Sérum Facial Glow vem em um frasco com conta-gotas, </p>
-        <p>que facilita a aplicação na dose certa. Sua fórmula leve </p>
-        <p>ajuda a deixar a pele com aspecto saudável, uniforme e </p>
-        <p>radiante. Use de manhã e à noite, antes do hidratante.</p>
-      <button>+</button> 1 <button>-</button>
-      <p>R$ 79,90</p>
-    </div>
-
-
-
-    <div class="pagamento"></div>
-      <h2>Resumo do pedido</h2>
-      <p>Subtotal: R$ 329,70</p>
-      <p>Frete internacional: R$ 32,70</p>
-      <p><strong>Total: R$ 361,70</strong></p>
-      <input type="text" placeholder="Cupom de descontos">
-      <button>Finalizar a compra</button>
-    </div>
+            <aside class="resumo">
+                <h2>Resumo do pedido</h2>
+                <p><span>Subtotal</span><strong>R$ 329,70</strong></p>
+                <p><span>Frete internacional</span><strong>R$ 32,70</strong></p>
+                <p class="total"><span>Total</span><strong>R$ 362,40</strong></p>
+                <input type="text" placeholder="Cupom de desconto" aria-label="Cupom de desconto">
+                <button class="finalizar" type="button">Finalizar a compra</button>
+            </aside>
+        </div>
     </main>
-    
-    </body>
-    </html>
+</body>
+</html>
