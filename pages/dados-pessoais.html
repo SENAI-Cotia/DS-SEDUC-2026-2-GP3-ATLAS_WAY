@@ -9,34 +9,37 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../styles/secoes.css">
-    <title>Seções de Produtos</title>
+    <link rel="stylesheet" href="../styles/dados-pessoais.css">
+    <title>Dados pessoais</title>
 </head>
 <body>
 
     <header>
         <div class="nav">
                 <nav>
-                    <img src="../imagens/logo.png" alt="" />
+                    <img src="../imagens/logo.png" alt="Logo Atlasway" />
                     
                     <div id="icon">
-                        <input type="text"  placeholder="Digite a categoria" />
-                        <label for="text" ></label><i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="busca" placeholder="Digite a categoria" />
+                        <label for="busca"></label>
                         <a href=""><i class="fa-regular fa-user"></i></a>
                         <a href=""><i class="fa-solid fa-gear"></i></a>
                         <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
                     </div>
                     
                 </nav>
+            </div>
     </header>
     <main>
+    
+    <section class="pagina">
 
-        <section class="confg">
-            <div class="">
-                <article>
+        <section class="configuracao">
+            <div>
+                <article class="confg">
                     <ul>
-                        <li>Cofiguração</li>
-                        <li>Dados pessoais</li>
+                        <li><a href="../pages/configuracoes.html">Configuração</a></li>
+                        <li id="grande">Dados pessoais</li>
                         <li>Sair da conta</li>
                     </ul>
                 </article>
@@ -44,133 +47,207 @@
         </section>
 
         <section class="blocoUm">
-            <div class="quadrados">
-                <h3>Nome de usuario:</h3>  
-                <h3>Guliherme S</h3>
-            </div>
 
-            <div class="quadrados">
-                <h3>Numero de telefone</h3>
-                <h3>11 3248-9374</h3>
+        <div class="caixa">
+
+            <div class="quadradoAzul">
+                <h4>Nome de usuário:</h4>  
+                <p>Guilherme S</p>
             </div>
+            <div class="quadradosBege">
+                <h4>Número de telefone</h4>
+                <p>11 3248-9374</p>
+            </div>
+            <div class="quadradosRoxo">
+                <h4>E-mail</h4>
+                <p>guilherme.silvestre@gmail</p>
+            </div>
+        </div>
 
             <div class="rastreamento">
-                <h3>Pedidos em andamento</h3>
-                <h4>Serum Facial e Lamen istantaneo Buldrak</h4>
-                <h4>Previsão: 5 dias</h4>
-                <h5>comprado</h5>
-                <h5>saiou da corea</h5>
-                <h5>Alfandega</h5>
-                <h5>A caminho</h5>
-                <h5>entregue</h5>
+            <div class="topo">
+                <div>
+                    <h3>Pedido em andamento</h3>
+                    <p>Sérum Facial e Lámen Instantâneo Buldak</p>
+                </div>
+                <p class="dias">Previsão: 5 dias</p>
             </div>
 
-            <div class="historico">
-                 <h3>Histórico de compras</h3>
-                        <div class="teto">
-                            <h4>Produtos</h4>
-                            <h4>Status</h4>
-                            <h4>Valor</h4>
-                        </div>
-                    <div class="produtos">
-                        <h5>Serum Facial</h5>
-                        <h5>Lamem instantaneo Picante Buldak</h5>
-                        <h5>Bebida Lactea Gaseificada</h5>
-                        <h5>Óleo de Limpeza Ginseng</h5>
-                        <h5>Shin Ramyun Gourmet Spicy</h5>
-                        <h5>Tonico Calmante Limpeza Profunda</h5>
-                    </div>
-                    <div class="status">
-                        <h5>Em alfândega</h5>
-                        <h5>Em alfândega</h5>
-                        <h5>Entregue</h5>
-                        <h5>Entregue</h5>
-                        <h5>Entregue</h5>
-                        <h5>Entregue</h5>
-                    </div>
-                    <div class="Valor">
-                        <h5>R$90,50</h5>
-                        <h5>R$39,40</h5>
-                        <h5>R$29,00</h5>
-                        <h5>R$79,00</h5>
-                        <h5>R$32,00</h5>
-                        <h5>R$70,00</h5>
-                    </div>
+            <ol class="etapas">
+                <li class="feito">
+                    <span class="circulo"><i class="fa-solid fa-check"></i></span>
+                    Comprado
+                </li>
+                <li class="feito">
+                    <span class="circulo"><i class="fa-solid fa-check"></i></span>
+                    Saiu da Coreia
+                </li>
+                <li class="atual">
+                    <span class="circulo"></span>
+                    Alfândega
+                </li>
+                <li>
+                    <span class="circulo"></span>
+                    A caminho
+                </li>
+                <li>
+                    <span class="circulo"></span>
+                    Entregue
+                </li>
+            </ol>
+        </div>
 
+            <div class="historico">
+                <h3>Histórico de compras</h3>
+                
+                <table>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Status</th>
+                            <th>Valor</th>
+                        </tr>
+                        <tr>
+                            <td>Sérum Facial</td>
+                            <td id="box">Em alfândega</td>
+                            <td>R$ 90,50</td>
+                        </tr>
+                        <tr>
+                            <td>Lámen Instantâneo Picante Buldak</td>
+                            <td id="box">Em alfândega</td>
+                            <td>R$ 39,40</td>
+                        </tr>
+                        <tr>
+                            <td>Bebida Láctea Gaseificada</td>
+                            <td>Entregue</td>
+                            <td>R$ 29,00</td>
+                        </tr>
+                        <tr>
+                            <td>Óleo de Limpeza Ginseng</td>
+                            <td>Entregue</td>
+                            <td>R$ 79,00</td>
+                        </tr>
+                        <tr>
+                            <td>Shin Ramyun Gourmet Spicy</td>
+                            <td>Entregue</td>
+                            <td>R$ 32,00</td>
+                        </tr>
+                        <tr>
+                            <td>Tônico Calmante Limpeza Profunda</td>
+                            <td>Entregue</td>
+                            <td>R$ 70,00</td>
+                        </tr>
+                </table>
             </div>
 
             <div class="compreNovamente">
-                <div class="proRoxo">
-                    <img src="" alt="">
-                    <h4>Sérum Facial</h4>
-                    <h5>R$ 90,50</h5>
-                    <button>Comprar de novo</button>
+                <h2>Compre novamente</h2>
+
+                <div class="cardRoxo">
+                    <img src="../img/serum-facial.png" alt="Serum facial">
+
+                    <div class="serum">
+                        <p>Sérum Facial</p>
+                        <p>R$ 90,50</p>
+                        <button>Comprar de novo</button>
+                    </div>
                 </div>
-                <div class="azul">
-                    <img src="" alt="">
-                    <h4>Óleo de linpeza ginset</h4>
-                    <h5>R$ 79,00</h5>
-                    <button>Comprar de novo</button>
+
+                <div class="cardAzul">
+                    <img src="../img/fone-bluetooth.png" alt="Oleo limpeza">
+
+                    <div class="oleo">
+                        <p>fone-bluetooth</p>
+                        <p>R$ 79,00</p>
+                        <button>Comprar de novo</button> 
+                    </div>
                 </div>
-                <div class="pele">
-                    <img src="" alt="">
-                    <h4>Tônico Calmante</h4>
-                    <h5>R$ 70,00</h5>
-                    <button>Comprar de novo</button>
+
+                <div class="cardPele">
+                    <img src="../img/garrafa-termica.png" alt="Tonico calmante">
+                    <div class="tonico">
+                        <p>garrafa-termica</p>
+                        <p>R$ 70,00</p>
+                        <button>Comprar de novo</button>
+                    </div>
+                </div>
+
+                <div class="LamemRoxo">
+                    <img src="../img/ecobag.png" alt="Lamen picante">
+
+                    <div class="lamen">
+                        <p>ecobag</p>
+                        <p>R$ 39,40</p>
+                        <button>Comprar de novo</button>
+                    </div>
                 </div>
              
             </div>
         </section>
 
-        <section class="clocoDois">
-
-            <div class="quadrados">
-                <h3>E-mail</h3>
-                <h3>guilherme.silvestre@gmail</h3>
-            </div>
+        <section class="blocoDois">
 
             <div class="grafico">
                 <h3>Gasto por categoria</h3>
-                <h3>Total: R$ 339,90</h3>
+                <p>Total: R$ 339,90</p>
 
-                <img src="" alt="">
-                <div class="retangulo">
-                    <h4>Skincare</h4>
-                    <h5>R$ 239,50/ 75%</h5>
-                </div>
-                <div class="retangulo">
-                    <h4>comida</h4>
-                    <h5>R$ 71,40/ 21%</h5>
-                </div>
-                <div class="retangulo">
-                    <h4>bebidas</h4>
-                    <h5>R$ 29,00 / 8,5%</h5>
-                </div>
+                <div class="pizza"></div>
+                    <div class="retangulo">
+                        <span class="bolinhaRoxa"></span>
+                        <p>Skincare</p>
+                        <p>R$ 239,50 / 70,5%</p>
+                    </div>
+                    <div class="retangulo">
+                        <span class="bolinhaLilas"></span>
+                        <p>Comida</p>
+                        <p>R$ 71,40 / 21%</p>
+                    </div>
+                    <div class="retangulo">
+                        <span class="bolinhaPele"></span>
+                        <p>Bebidas</p>
+                        <p>R$ 29,00 / 8,5%</p>
+                    </div>
             </div>
 
             <div class="pagamentos">
-                <h4>Método de pagamento</h4>
-                <h5>Pix e cartão de débito</h5>
-                <img src="" alt="">
-                <h4>Débito</h4>
-                <img src="" alt="">
-                <h4>Pix</h4>
-                <h4>Total: R$339,90</h4>
+                <h3>Método de pagamento</h3>
+                
+                <div class="cartoes">
+                    <p>Pix e cartão de débito</p>
+
+                    <div class="debito">
+                        <div class="baseDebito"></div>
+                        <div class="listra"></div>
+                        <div class="listraDois"></div>
+                        <div class="circuloUm"></div>
+                        <div class="circuloDois"></div>
+                        <p>Débito</p>
+                    </div>
+    
+                
+                <div class="basePix">
+                    <div class="pix"> <img src="../img/imgPìx.png" alt="Simbolo do pix "></div>
+                    <p>Pix</p>
+                </div>
+                    
+            </div>
+            <div class="dinheiro">
+                <p>Total: R$339,90</p>
+            </div>
             </div>
 
             <div class="endereco">
                 <h3>Endereço de entrega</h3>
-                <i></i>
-                <h3>Rua das Flores, 123</h3>
-                <h4>cotia, SP CEP 02300-500</h4>
                 
+                <div class="caixaRua">
+                <i class="fa-solid fa-house"></i>
+                    <p>Rua das Flores, 123</p>
+                        <p>Cotia, SP - CEP 02300-500</p>
+                    <button>Adicionar novo endereço <i class="fa-solid fa-house"></i></button>
+                </div>
             </div>
 
         </section>
-
-
-    </main>
-                
-                
-                
-        </div>
+     </section>
+        </main>
+    </body>  
+</html>

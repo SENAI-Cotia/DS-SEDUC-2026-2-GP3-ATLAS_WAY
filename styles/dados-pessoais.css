@@ -1,9 +1,14 @@
 * {
     margin: 0;
     padding: 0;
+    font-family: "poppins", sans-serif;
 }
 
-img {
+body {
+    color: #2e0f3a;
+}
+
+.nav img {
     width: 150px;
 }
 
@@ -12,14 +17,469 @@ a {
 }
 
 #icon {
+    gap:10px;
     display: flex;
     align-items: center;
-    margin-left:675px ;
+    margin-left:auto;
+    margin-right: 30px;
 }
 
-#text {
+nav {
+    padding: 5px;
+    display: flex;
+    border-bottom: 2px solid #D0C3DF ;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.configuracao {
+    font-size: 22px;
+    display: flex;
+    width: 375px;   
+    max-width: 375px;
+    margin-left: 25px; 
+}
+
+#grande {
+    border-radius: 12px;
+    background: #AEE4E8;
+    padding: 5px;
+}
+
+.blocoUm {
+    margin-left: 20px;
+    margin-right: 20px;
+    max-width: 900px;
+    margin-top: 40px;
+}
+
+.caixa {
+    gap: 20px;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.quadradoAzul {
+    background:#AEE4E8;
+    border-radius: 12px;
+    border: 1px solid rgb(85, 85, 85);
+    width: 320px;
+    padding: 6px;
+}
+
+.quadradosBege {
+    background:#FDE8E5;
+    border-radius: 12px;
+    border: 1px solid rgb(85, 85, 85);
+    width: 320px;
+    padding: 6px;
+}
+
+.quadradosRoxo {
+    background:#D0C3DF;
+    border-radius: 12px;
+    border: 1px solid rgb(85, 85, 85);
+    width: 320px;
+    padding: 6px;
+}
+
+.rastreamento {
+    padding: 16px;
+    border: 1px solid #3A1238;
+    border-radius: 12px;
+    background: #FDE8E5;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    height: 24px;
+}
+
+.dias {
+    background: #3A1238;
+    color: #ffffff;
+    font-size: 12px;
+    padding: 4px;
+    border-radius: 7px;
+}
+
+.etapas {
+    list-style: none;
+    display: flex;
+    margin-top: 60px;    
+}
+
+.etapas li {
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.circulo {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid #3A1238;
+    background: #ffffff;
+    color: #ffffff;
+    font-size: 11px;
     display: flex;
     align-items: center;
-    gap: 45px;
-    margin-left: 470px;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+.feito .circulo {
+    background: #3A1238;
+}
+
+.atual .circulo {
+    background: #AEE4E8;
+    border-width: 4px;
+}
+
+.etapas li::after {
+    content: "";
+    position: absolute;
+    top: 11px;
+    left: 50%;
+    width: 100%;
+    border-top: 3px dotted #3A1238;
+}
+
+.etapas li:last-child::after {
+    display: none;
+}
+
+.pagina {
+    display: flex;
+}
+
+.historico {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #3A1238;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.historico h3 {
+    margin-right: 120px;
+    margin-left: 12px;
+}
+
+table {
+    margin-bottom: 50px;
+    margin-top: 20px;
+    margin-left: 40px;
+    width: 800px;
+    height: 320px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #D0C3DF;
+}
+
+td {
+    border-bottom:1px solid #D0C3DF;
+}
+
+.blocoDois {
+    margin-top: 40px;
+    width: 420px;
+}
+
+.grafico {
+    background:#AEE4E8;
+    padding: 12px;
+    border: 1px solid #3A1238;
+    margin-bottom: 12px;
+    border-radius: 12px;
+
+}
+
+.pizza {
+    position: relative;
+    width: 120px;
+    height:120px;
+    margin: 20px auto;
+    border-radius: 100%;
+    background: #3A1238;
+        background: conic-gradient(
+        #2e0f3a 0% 70.5%,
+        #cbbfe0 70.5% 91.5%,
+        #fde6e2 91.5% 100%
+        );
+}
+    
+.bolinhaRoxa {
+    margin-right: 12px;
+    position:relative;
+    background: #3A1238;
+    border: 3px solid #2e0f3a;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+
+}
+
+.bolinhaLilas {
+    position:relative;
+    background: #cbbfe0;
+    border: 3px solid #2e0f3a;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    margin-right: 12px;
+}
+
+.bolinhaPele {
+    margin-right: 12px;
+    position:relative;
+    background: #fde6e2;
+    border: 3px solid #2e0f3a;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+}
+
+.retangulo {
+    margin: auto;
+    padding: 5px;
+    flex-wrap: wrap;
+    width:180px;
+    display: flex;
+    border: 1px solid #3A1238;
+    border-radius: 12px;
+    text-align: center;
+    background: #ffffff;
+}
+
+.pagamentos {
+    border: 1px solid #3A1238;
+    margin-bottom: 12px;
+    background: #D0C3DF;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.debito {
+    width: 220px;
+    display: flex;
+    flex-wrap: wrap;
+}
+ 
+.baseDebito {
+    border: 1px solid #2e0f3a;
+    position: relative;
+    background: #ffffff;
+    width: 180px;
+    height: 100px;
+    margin: auto;
+    border-radius: 12px;
+}
+
+.basePix img {
+    width: 60px;
+    margin-top:30px;
+    margin-left: 60px;
+}
+
+.basePix p{
+    margin-left: 42px;
+}
+
+.listra {
+    position: relative;
+    background: #3A1238;
+    width: 180px;
+    height: 20px;
+    bottom: 80px;
+    left: 20px;
+
+}
+
+.listraDois {
+    position: relative;
+    background: #AEE4E8;
+    width: 40px;
+    height: 15px;
+    bottom: 30px;
+    right: 140px;
+}
+
+.circuloUm {
+    position: relative;
+    background: #fde6e2;
+    border: 1px solid #2e0f3a;
+    border-radius: 100%;
+    width: 18px;
+    height: 18px;
+    left: 160px;
+    bottom: 60px;
+
+}
+
+.circuloDois {
+    position: relative;
+    background: #AEE4E8;
+    border: 1px solid #2e0f3a;
+    border-radius: 100%;
+    width: 18px;
+    height: 18px;
+    left: 130px;
+    bottom: 60px;
+}
+
+.pix {
+    border: 1px solid #2e0f3a;
+    position: relative;
+    background: #AEE4E8;
+    width: 180px;
+    height: 100px;
+    margin: auto;
+    border-radius: 12px;
+    margin-bottom:10px ;
+}
+
+.dinheiro {
+    color: rgb(108, 102, 112);
+    width: 120px;
+    height: 30px;
+    padding: 5px;
+    border-radius: 6px;
+    border: 1px solid #3A1238;
+    background: #ffffff;
+}
+
+.compreNovamente {
+    border:1px solid #3A1238;
+    display: flex;
+    border-radius: 12px;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 12px;
+}
+
+.compreNovamente h2 {
+    margin-right: 70%;
+}
+
+.compreNovamente img {
+    width: 80px;
+    margin-left: 40px;
+}
+
+.cardRoxo {
+    border:2px solid #3A1238;
+    border-radius: 12px;
+    background: #D0C3DF;
+    width: 160px;
+    height: 220px;
+
+}
+
+.serum {
+    margin-top: 20px;
+    text-align: center;
+    
+}
+
+button {
+    color: #ffffff;
+    padding: 4px;
+    border: 0px;
+    border-radius: 12px;
+    background: #3A1238;
+}
+
+.LamemRoxo {
+    border:1px solid #3A1238;
+    background: #D0C3DF;
+    width: 160px;
+    height: 220px;
+    border-radius: 12px;
+}
+
+.lamen {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.cardAzul {
+    border:1px solid #3A1238;
+    background:#AEE4E8 ;
+    width: 160px;
+    height: 220px;
+    border-radius: 12px;
+}
+
+.cardAzul img {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.oleo {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.cardPele {
+    border:1px solid #3A1238;
+    background: #FDE8E5;
+    width: 160px;
+    height: 220px;
+    border-radius: 12px;
+}
+
+.tonico {
+    text-align: center;
+}
+
+.endereco {
+    padding: 12px;
+    border: 1px solid #3A1238;
+    background: #fde6e2;
+    border-radius: 12px;
+    font-size: 20px;
+
+    
+}
+
+.endereco h3 {
+    margin-bottom: 12px;
+}
+
+.endereco i {
+    margin-right: 20px;
+}
+
+.endereco p {
+    margin-right: 20px;
+}
+
+.endereco button {
+    margin-bottom: 12px;
+    padding: 12px;
+    border-radius: 20px;
+    font-size: 15px;
+
+}
+
+.caixaRua {
+
+    display: flex;
+    flex-wrap: wrap;
 }
