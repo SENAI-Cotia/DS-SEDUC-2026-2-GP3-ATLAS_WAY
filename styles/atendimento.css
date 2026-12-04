@@ -1,9 +1,5 @@
 * {
     box-sizing: border-box;
-<<<<<<< HEAD
-    margin: 0;
-    padding: 0;
-=======
 }
 
 body {
@@ -169,7 +165,6 @@ h1 {
 
 body{
     background-color: #ffffff;
->>>>>>> origin/main
 }
 
 :root {
