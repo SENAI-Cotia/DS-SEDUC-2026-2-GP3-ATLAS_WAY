@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Configurações - Atlasway</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles/felipe.css">
 </head>
 <body>
@@ -12,7 +15,10 @@
         <a class="aba" href="#">Configuração</a>
 
         <div class="icones">
-            <input class="busca" type="text" placeholder="Buscar produto">
+            <label class="busca">
+                <span>⌕</span>
+                <input type="text" placeholder="Digite o produto" aria-label="Digite o produto">
+            </label>
             <a href="#" aria-label="Configurações">⚙</a>
             <a href="#" aria-label="Minha conta">👤</a>
             <a href="#" aria-label="Carrinho">🛒</a>
@@ -20,12 +26,15 @@
     </header>
 
     <main>
-        <div class="primeira-linha">
-            <nav class="menu">
-                <a class="selecionado" href="#">Configuração</a>
-                <a href="dados-pessoais.html">Dados pessoais</a>
-                <a href="#">Sair</a>
+        <nav class="menu">
+                <ul>
+                    <li><a class="selecionado" href="#">Configuração</a></li>
+                    <li><a href="dados-pessoais.html">Dados pessoais</a></li>
+                    <li><a href="#">Sair</a></li>
+                </ul>
             </nav>
+        <div class="primeira-linha">
+            
 
             <section class="seguranca">
                 <h2>Segurança</h2>
@@ -41,28 +50,31 @@
                         <h3>Verificação em duas etapas</h3>
                         <p>Mais proteção para login</p>
                     </div>
-                    <input type="checkbox" checked aria-label="Ativar verificação em duas etapas">
+                    <label class="interruptor">
+                        <input type="checkbox" checked aria-label="Verificação em duas etapas">
+                        <span></span>
+                    </label>
                 </div>
             </section>
         </div>
 
         <section class="notificacoes">
-            <h2>Notificações</h2>
+            <h2>Notificação</h2>
             <div class="linha">
                 <div><h3>Atualizações do pedido</h3><p>Envio, trânsito e entrega</p></div>
-                <input type="checkbox" checked aria-label="Atualizações do pedido">
+                <label class="interruptor"><input type="checkbox" checked aria-label="Atualizações do pedido"><span></span></label>
             </div>
             <div class="linha">
                 <div><h3>Promoções e cupons</h3><p>Ofertas exclusivas por e-mail</p></div>
-                <input type="checkbox" checked aria-label="Promoções e cupons">
+                <label class="interruptor"><input type="checkbox" checked aria-label="Promoções e cupons"><span></span></label>
             </div>
             <div class="linha">
                 <div><h3>Lançamentos</h3><p>Novidades das seções que você curte</p></div>
-                <input type="checkbox" checked aria-label="Lançamentos">
+                <label class="interruptor"><input type="checkbox" checked aria-label="Lançamentos"><span></span></label>
             </div>
             <div class="linha">
                 <div><h3>Avisos por WhatsApp</h3><p>Receba o rastreio no celular</p></div>
-                <input type="checkbox" checked aria-label="Avisos por WhatsApp">
+                <label class="interruptor"><input type="checkbox" checked aria-label="Avisos por WhatsApp"><span></span></label>
             </div>
         </section>
 
@@ -93,7 +105,10 @@
                     <h3>Recomendações personalizadas</h3>
                     <p>Usar meu histórico para sugerir produtos</p>
                 </div>
-                <input type="checkbox" checked aria-label="Recomendações personalizadas">
+                <label class="interruptor">
+                    <input type="checkbox" checked aria-label="Recomendações personalizadas">
+                    <span></span>
+                </label>
             </div>
             <div class="linha">
                 <div>
