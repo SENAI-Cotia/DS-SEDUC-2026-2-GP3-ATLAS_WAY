@@ -25,7 +25,7 @@ a {
     text-decoration: none;
 }
 
-/* Flexbox compartilhado */
+
 .topo,
 .navegacao,
 .acoes-topo,
@@ -34,7 +34,7 @@ a {
     align-items: center;
 }
 
-/* Cores compartilhadas */
+
 .icone-topo.selecionado,
 .boas-vindas h1 span,
 .resumo-pedidos,
@@ -283,80 +283,3 @@ a {
     display: inline-block;
 }
 
-@media (max-width: 760px) {
-    .topo {
-        flex-wrap: wrap;
-        gap: 12px;
-    }
-
-    .marca img {
-        width: 130px;
-    }
-
-    .navegacao {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-        gap: 22px;
-    }
-
-    .painel {
-        grid-template-columns: 1fr;
-        gap: 18px;
-        padding: 18px;
-    }
-
-    .menu-conta nav {
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 5px 12px;
-    }
-
-    .menu-conta a {
-        padding: 6px 2px;
-    }
-
-    .menu-conta a.sair {
-        margin-top: 0;
-        border-top: 0;
-    }
-
-    .pedido {
-        grid-template-columns: 42px minmax(0, 1fr) auto;
-        gap: 8px;
-    }
-
-    .status {
-        grid-column: 2;
-        justify-self: start;
-    }
-
-    .preco {
-        grid-column: 3;
-        grid-row: 1;
-    }
-
-    .pedido .botao {
-        grid-column: 3;
-        grid-row: 2;
-    }
-}@media (max-width: 480px) {
-    .boas-vindas {
-        min-height: 95px;
-    }.boas-vindas h1 {
-        font-size: 18px;
-    }.boas-vindas p {
-        font-size: 9px;
-    }.resumo {
-        gap: 8px;
-    }.cartao-resumo {
-        min-height: 66px;
-        padding: 8px;
-    }
-    .cartao-resumo span {
-        font-size: 8px;
-    }.enderecos {
-        grid-template-columns: 1fr;
-    }
-
-}

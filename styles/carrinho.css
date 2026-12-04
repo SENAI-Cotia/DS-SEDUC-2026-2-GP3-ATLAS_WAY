@@ -222,26 +222,3 @@ main h1 {
     }
 }
 
-@media (max-width: 450px) {
-    .produto {
-        flex-wrap: wrap;
-        gap: 8px;
-    }
-
-    .produto img {
-        width: 60px;
-        height: 60px;
-    }
-
-    .descricao {
-        min-width: calc(100% - 72px);
-    }
-
-    .produto p {
-        font-size: 12px;
-    }
-
-    .quantidade {
-        margin-left: 68px;
-    }
-}
