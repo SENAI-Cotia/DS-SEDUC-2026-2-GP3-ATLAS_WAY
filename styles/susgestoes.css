@@ -13,7 +13,13 @@ body {
 }
 
 a {
-    text-decoration: none;
+    margin-right: auto;
+  color: #3A1238;
+  text-decoration: none;
+}
+
+#id {
+    color: #ffffff;
 }
 
 #icon {

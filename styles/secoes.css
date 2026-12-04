@@ -4,17 +4,23 @@
     font-family: "poppins", sans-serif
 }
 
+body {
+    font-size: 13px;
+}
+
 img {
     width: 150px;
 
 }
 
 a {
-    text-decoration: none;
-
+    margin-right: auto;
+  color: #3A1238;
+  text-decoration: none;
 }
 
 #icon {
+    width: 90px;
     display: flex;
     align-items: center;
     margin-left:675px ;
@@ -40,13 +46,13 @@ input {
 nav {
     padding: 5px;
     display: flex;
-    gap: 30px;
+    gap: 20px;
     border-bottom: 2px solid #D0C3DF ;
     align-items: center;
 }
 
 .nav {
-    max-width: 2000px ;
+    margin-left: auto;
 }
 
 i {
@@ -76,8 +82,6 @@ i {
 .skincare, .Eletrônicos, .Comida {
     background: #FDE8E5;
     border: 2px solid #3A1238;
-    
-    
 }
 
 .Maquiagem, .pets {
