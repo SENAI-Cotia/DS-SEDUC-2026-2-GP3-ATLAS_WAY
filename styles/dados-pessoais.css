@@ -2,7 +2,9 @@
     margin: 0;
     padding: 0;
     font-family: "poppins", sans-serif;
+}
 
+body {
     color: #2e0f3a;
 }
 
@@ -19,6 +21,7 @@ a {
     display: flex;
     align-items: center;
     margin-left:auto;
+    margin-right: 30px;
 }
 
 nav {
@@ -187,7 +190,6 @@ th {
     background: #D0C3DF;
 }
 
-
 td {
     border-bottom:1px solid #D0C3DF;
 }
@@ -218,7 +220,7 @@ td {
         #cbbfe0 70.5% 91.5%,
         #fde6e2 91.5% 100%
         );
-    }
+}
     
 .bolinhaRoxa {
     margin-right: 12px;
@@ -278,7 +280,7 @@ td {
     display: flex;
     flex-wrap: wrap;
 }
-
+ 
 .baseDebito {
     border: 1px solid #2e0f3a;
     position: relative;
@@ -325,7 +327,6 @@ td {
     border-radius: 100%;
     width: 18px;
     height: 18px;
-    bottom: 0px;
     left: 160px;
     bottom: 60px;
 
@@ -341,7 +342,6 @@ td {
     left: 130px;
     bottom: 60px;
 }
-
 
 .pix {
     border: 1px solid #2e0f3a;
@@ -378,10 +378,9 @@ td {
 }
 
 .compreNovamente img {
-    width: 50px;
-    margin-left: 50px;
+    width: 80px;
+    margin-left: 40px;
 }
-
 
 .cardRoxo {
     border:2px solid #3A1238;
@@ -392,7 +391,7 @@ td {
 }
 
 .serum {
-    margin-top: 10px;
+    margin-top: 20px;
     text-align: center;
 }
 
@@ -414,7 +413,7 @@ button {
 
 .lamen {
     text-align: center;
-    margin-top: 30px;
+    margin-top: 25px;
 }
 
 .cardAzul {
@@ -425,7 +424,13 @@ button {
     border-radius: 12px;
 }
 
+.cardAzul img {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
 .oleo {
+    margin-top: 15px;
     text-align: center;
 }
 
@@ -438,7 +443,6 @@ button {
 }
 
 .tonico {
-    margin-top: 25px;
     text-align: center;
 }
 
