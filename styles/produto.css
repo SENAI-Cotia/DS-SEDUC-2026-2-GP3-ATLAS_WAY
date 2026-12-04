@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+body {
+    color: red;
+=======
 * {
   margin: 0;
   padding: 0;
@@ -168,4 +172,5 @@ img.azul {
   padding: 8px 12px;
   border-radius: 20px;
   font-weight: bold;
+>>>>>>> 3e25ec0785d6a489b899aba05587b1c8c06ff6e0
 }
