@@ -1,14 +1,4 @@
-.topo {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-    padding: 10px 24px;
-    border-bottom: 1px solid #d7c6df;
-}
 
-.logo {
-    width: 110px;
-}
 
 .menu {
     display: flex;
@@ -21,37 +11,65 @@
     text-decoration: none;
 }
 
-.icones {
+img {
+    width: 150px;
+
+}
+
+a {
+    margin-right: auto;
+  color: #3A1238;
+  text-decoration: none;
+}
+
+#icon {
+    width: 90px;
     display: flex;
     align-items: center;
-    gap: 10px;
+    margin-left:675px ;
+    
+
+}
+
+#text {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-left: 470px;
+
+}
+
+input {
+    text-align: center;
+    border-radius: 6px;
+    padding: 6px;
+    border: 2px solid #D0C3DF;
+}
+
+nav {
+    padding: 5px;
+    display: flex;
+    gap: 20px;
+    border-bottom: 2px solid #D0C3DF ;
+    align-items: center;
+}
+
+.nav {
     margin-left: auto;
 }
 
-.busca {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    padding: 5px 8px;
-    border: 1px solid #bca8c5;
-    border-radius: 14px;
+i {
+    background: rgba(255, 255, 255, 0.712);
+    padding: 12px;
+    border: 1px solid white;
+    border-radius: 22px;
 }
 
-.busca input {
-    width: 120px;
-    border: 0;
-    outline: 0;
-}
-
-.icone {
-    color: #351333;
-    text-decoration: none;
-}
 
 .carrinho-icone {
     padding: 6px;
     border-radius: 50%;
-    background: #aee4e8;
+    background: #060e0f;
 }
 
 main {

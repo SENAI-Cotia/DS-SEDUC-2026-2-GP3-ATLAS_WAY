@@ -9,6 +9,60 @@ body {
     background: #ffffff;
     font-family: Poppins, Arial, sans-serif;
 }
+img {
+    width: 150px;
+
+}
+
+a {
+    margin-right: auto;
+  color: #3A1238;
+  text-decoration: none;
+}
+
+#icon {
+    width: 90px;
+    display: flex;
+    align-items: center;
+    margin-left:675px ;
+    
+
+}
+
+#text {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-left: 470px;
+
+}
+
+input {
+    text-align: center;
+    border-radius: 6px;
+    padding: 6px;
+    border: 2px solid #D0C3DF;
+}
+
+nav {
+    padding: 5px;
+    display: flex;
+    gap: 20px;
+    border-bottom: 2px solid #D0C3DF ;
+    align-items: center;
+}
+
+.nav {
+    margin-left: auto;
+}
+
+i {
+    background: rgba(255, 255, 255, 0.712);
+    padding: 12px;
+    border: 1px solid white;
+    border-radius: 22px;
+}
+
 
 .cabecalho {
     display: flex;
