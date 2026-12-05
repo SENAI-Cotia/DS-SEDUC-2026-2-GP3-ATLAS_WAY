@@ -4,29 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seu carrinho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles/carrinho.css">
 </head>
 <body>
     <header class="topo">
-              <div class="nav">
-            <nav>
-                <img src="../imagens/logo.png" alt="" />
-                <div id="text">
-                    <a href="../pages/Produtos.html">Pagina inicial</a>
-                    <a href="#" id="botao"><strong>Seções</strong></a>
-                </div>
-                
-                <div id="icon">
-                    
-                   <input type="text"  placeholder="Digite a categoria" />
-                   <label for="text" ></label>
-                    <a href="../pages/minhaConta.html"><i class="fa-regular fa-user"></i></a>
-                    <a href="../pages/configuracoes.html"><i class="fa-solid fa-gear"></i></a>
-                    <a href="../pages/carrinho.htm"><i class="fa-solid fa-cart-shopping"></i></a>
-                </div>
-                
+        <nav class="barra">
+            <img class="logo" src="../imagens/logo.png" alt="Atlasway">
+            <div class="links">
+                <a href="../pages/susgestoes.html">Sugestões</a>
+                <a href="../pages/Produtos.html">Principais Produtos</a>
+            </div>
+            <div class="busca">
+                <input type="search" placeholder="digite o Produto" aria-label="Buscar produto">
+                <span class="icone-busca" aria-hidden="true"></span>
+            </div>
+            <nav class="atalhos" aria-label="Atalhos">
+                <a href="../pages/configuracoes.html" aria-label="Configurações">⚙</a>
+                <a href="../pages/minhaConta.html" aria-label="Minha conta">♙</a>
+                <a class="carrinho-icone" href="../pages/carrinho.html" aria-label="Carrinho">🛒</a>
             </nav>
-        </div>
+        </nav>
     </header>
 
     <main>
@@ -38,12 +38,12 @@
                     <img src="../img/fone-bluetooth.png" alt="Fone Bluetooth rosa">
                     <div class="descricao">
                         <h2>Fone Bluetooth</h2>
-                        <p>Leve, compacto e com estojo de carregamento. Ideal para ouvir suas músicas em qualquer lugar.</p>
+                        <p>Leve, compacto e com acabamento rosa delicado, o Fone Bluetooth une estilo e praticidade. Conecta sem fios, acompanha você do trabalho à academia e vem com estojo de carregamento que cabe no bolso. É o acessório ideal para quem quer som de qualidade sem abrir mão do visual.</p>
                     </div>
                     <div class="quantidade" aria-label="Quantidade: 1">
-                        <span>-</span>
-                        <span>1</span>
                         <span>+</span>
+                        <span>1</span>
+                        <span>−</span>
                     </div>
                     <strong>R$ 199,90</strong>
                 </article>
@@ -52,12 +52,12 @@
                     <img src="../img/garrafa-termica.png" alt="Garrafa térmica rosa">
                     <div class="descricao">
                         <h2>Garrafa Térmica</h2>
-                        <p>Uma garrafa prática e bonita para manter sua bebida na temperatura certa durante o dia.</p>
+                        <p>Mantenha suas bebidas na temperatura certa o dia todo. A Garrafa Térmica tem design moderno, tom rosa suave e tampa metálica elegante. É prática para levar na bolsa, na mochila ou na mesa do escritório, e ajuda você a se hidratar com muito mais charme.</p>
                     </div>
                     <div class="quantidade" aria-label="Quantidade: 1">
-                        <span>-</span>
-                        <span>1</span>
                         <span>+</span>
+                        <span>1</span>
+                        <span>−</span>
                     </div>
                     <strong>R$ 49,90</strong>
                 </article>
@@ -66,12 +66,12 @@
                     <img src="../img/serum-facial.png" alt="Sérum facial">
                     <div class="descricao">
                         <h2>Sérum Facial Glow</h2>
-                        <p>Um sérum leve para deixar sua rotina de cuidados com a pele ainda mais especial.</p>
+                        <p>Um toque de luminosidade na sua rotina de skincare. O Sérum Facial Glow vem em um frasco com conta-gotas, que facilita a aplicação na dose certa. Sua fórmula leve ajuda a deixar a pele com aspecto saudável, uniforme e radiante. Use de manhã e à noite, antes do hidratante.</p>
                     </div>
-                    <div class="quantidade" aria-label="Quantidade: 1">
-                        <span>-</span>
-                        <span>1</span>
+                    <div class="quantidade" aria-label="Quantidade: 2">
                         <span>+</span>
+                        <span>2</span>
+                        <span>−</span>
                     </div>
                     <strong>R$ 79,90</strong>
                 </article>
@@ -81,7 +81,7 @@
                 <h2>Resumo do pedido</h2>
                 <p><span>Subtotal</span><strong>R$ 329,70</strong></p>
                 <p><span>Frete internacional</span><strong>R$ 32,70</strong></p>
-                <p class="total"><span>Total</span><strong>R$ 362,40</strong></p>
+                <p class="total"><span>Total</span><strong>R$ 361,70</strong></p>
                 <input type="text" placeholder="Cupom de desconto" aria-label="Cupom de desconto">
                 <button class="finalizar" type="button">Finalizar a compra</button>
             </aside>

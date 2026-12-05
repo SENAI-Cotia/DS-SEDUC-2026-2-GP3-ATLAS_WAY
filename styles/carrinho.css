@@ -1,90 +1,119 @@
-
-
-.menu {
-    display: flex;
-    gap: 20px;
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
 }
 
-.menu a {
+body {
+    margin: 0;
     color: #351333;
-    font-size: 13px;
+}
+
+.barra {
+    padding: 28px 23px;
+    display: flex;
+    align-items: center;
+    margin-left: -5px;
+    justify-content: space-between;
+    border-bottom: 18px solid #d0c3df;
+}
+
+.logo {
+    width: 210px;
+}
+
+.links {
+    display: flex;
+    gap: 46px;
+}
+
+.links a {
+    color: #111;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+   text-align: center;
+    
+}
+
+.busca {
+    width: 202px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    border: 2px solid #80617f;
+    border-radius: 7px;
+    margin-right: -200px;
+    margin-left: 448px;
+}
+
+.busca input {
+    width: 100%;
+    padding: 5px 8px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    text-align: center;
+    font-size: 15px;
+}
+
+.icone-busca {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    margin: 0 7px;
+    border: 2px solid #351333;
+    border-radius: 50%;
+    position: relative;
+}
+
+.icone-busca::after {
+    width: 7px;
+    height: 2px;
+    position: absolute;
+    right: -5px;
+    bottom: -3px;
+    background: #351333;
+    content: "";
+    transform: rotate(45deg);
+}
+
+.atalhos {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.atalhos a {
+    color: #351333;
+    font-size: 24px;
     text-decoration: none;
 }
 
-img {
-    width: 150px;
-
-}
-
-a {
-    margin-right: auto;
-  color: #3A1238;
-  text-decoration: none;
-}
-
-#icon {
-    width: 90px;
+.atalhos .carrinho-icone {
+    width: 34px;
+    height: 34px;
     display: flex;
     align-items: center;
-    margin-left:675px ;
-    
-
-}
-
-#text {
-    display: flex;
-    align-items: center;
-    gap: 45px;
-    margin-left: 470px;
-
-}
-
-input {
-    text-align: center;
-    border-radius: 6px;
-    padding: 6px;
-    border: 2px solid #D0C3DF;
-}
-
-nav {
-    padding: 5px;
-    display: flex;
-    gap: 20px;
-    border-bottom: 2px solid #D0C3DF ;
-    align-items: center;
-}
-
-.nav {
-    margin-left: auto;
-}
-
-i {
-    background: rgba(255, 255, 255, 0.712);
-    padding: 12px;
-    border: 1px solid white;
-    border-radius: 22px;
-}
-
-
-.carrinho-icone {
-    padding: 6px;
+    justify-content: center;
     border-radius: 50%;
-    background: #060e0f;
+    background: #b6e6e9;
+    font-size: 19px;
 }
 
 main {
-    padding: 24px;
+    padding: 48px;
 }
 
 main h1 {
-    margin: 0 0 16px;
-    font-size: 24px;
+    margin: 0 0 20px;
+    font-size: 32px;
+    font-weight: 700;
 }
 
 .conteudo {
     display: flex;
     align-items: flex-start;
-    gap: 24px;
+    gap: 74px;
 }
 
 .produtos {
@@ -93,20 +122,29 @@ main h1 {
 }
 
 .produto {
+    min-height: 156px;
     display: flex;
     align-items: center;
-    gap: 14px;
-    padding: 12px 0;
-    border-bottom: 1px solid #bca8c5;
+    gap: 16px;
+    border-bottom: 6px solid #d0c3df;
 }
 
 .produto img {
-    width: 76px;
-    height: 76px;
+    width: 98px;
+    height: 107px;
+    flex-shrink: 0;
     object-fit: contain;
-    border: 1px solid #bca8c5;
-    border-radius: 6px;
+    border: 1px solid #9a7a98;
+    border-radius: 7px;
     background: #fde1e6;
+}
+
+.produto:nth-child(2) img {
+    background: #e8d9ef;
+}
+
+.produto:nth-child(3) img {
+    background: #c9eff0;
 }
 
 .descricao {
@@ -114,142 +152,79 @@ main h1 {
 }
 
 .produto h2 {
-    margin: 0 0 6px;
-    font-size: 16px;
+    margin: -23px 5px 3px;
+    font-size: 25px;
+    font-weight: 700;
 }
 
 .produto p {
-    margin: 0;
-    font-size: 13px;
-    line-height: 1.4;
+  margin: 7px;
+    color: #111;
+    font-size: 16px;
+    line-height: 1.55;
 }
 
 .quantidade {
     display: flex;
-    gap: 10px;
-    padding: 5px 9px;
-    border: 1px solid #bca8c5;
-    border-radius: 14px;
-    font-size: 12px;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 8px;
+    border: 1px solid #80617f;
+    border-radius: 13px;
+    font-size: 11px;
 }
 
 .produto strong {
-    min-width: 75px;
+    min-width: 90px;
     text-align: right;
-    font-size: 13px;
+    font-size: 15px;
 }
 
 .resumo {
-    width: 280px;
-    padding: 16px;
+    width: 308px;
+    flex-shrink: 0;
+    margin-top: 55px;
+    padding: 15px 9px 48px;
     border-radius: 8px;
     background: #fde1e6;
 }
 
+
 .resumo h2 {
     margin: 0 0 14px;
-    font-size: 18px;
+    font-size: 21px;
+    font-weight: 700;
 }
 
 .resumo p {
     display: flex;
     justify-content: space-between;
     gap: 12px;
-    margin: 10px 0;
-    font-size: 13px;
+    font-size: 15px;
 }
 
 .resumo .total {
-    padding-top: 10px;
-    border-top: 1px solid #bca8c5;
-    font-size: 16px;
+    padding-top: 8px;
+    border-top: 1px solid #9a7a98;
+    font-size: 20px;
 }
 
 .resumo input {
     width: 100%;
-    margin-top: 6px;
-    padding: 8px;
-    border: 1px solid #bca8c5;
-    border-radius: 4px;
+    padding: 5px 8px;
+    border: 1px solid #9a7a98;
+    border-radius: 7px;
+    font-size: 14px;
 }
 
 .finalizar {
     width: 100%;
-    margin-top: 10px;
-    padding: 9px;
+    margin-top: 12px;
+    padding: 5px;
     border: 0;
-    border-radius: 4px;
+    border-radius: 7px;
     background: #351333;
     color: white;
+    font-weight: 600;
     cursor: pointer;
-}
-
-@media (max-width: 700px) {
-    .topo {
-        flex-wrap: wrap;
-        gap: 12px;
-        padding: 10px 14px;
-    }
-
-    .logo {
-        width: 90px;
-    }
-
-    .menu {
-        gap: 12px;
-    }
-
-    .menu a {
-        font-size: 12px;
-    }
-
-    .icones {
-        width: 100%;
-        margin-left: 0;
-    }
-
-    .busca {
-        flex: 1;
-    }
-
-    .busca input {
-        width: 100%;
-    }
-
-    main {
-        padding: 18px 14px;
-    }
-
-    .conteudo {
-        flex-direction: column;
-    }
-
-    .produtos,
-    .resumo {
-        width: 100%;
-    }
-}
-
-@media (max-width: 450px) {
-    .produto {
-        flex-wrap: wrap;
-        gap: 8px;
-    }
-
-    .produto img {
-        width: 60px;
-        height: 60px;
-    }
-
-    .descricao {
-        min-width: calc(100% - 72px);
-    }
-
-    .produto p {
-        font-size: 12px;
-    }
-
-    .quantidade {
-        margin-left: 68px;
-    }
 }
