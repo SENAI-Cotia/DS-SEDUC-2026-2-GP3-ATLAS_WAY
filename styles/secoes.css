@@ -23,7 +23,7 @@ a {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:675px ;
+    margin-left:575px ;
     
 
 }
@@ -58,6 +58,14 @@ nav {
 i {
     background: rgba(255, 255, 255, 0.712);
     padding: 12px;
+    border: 1px solid white;
+    border-radius: 22px;
+}
+
+.cards i {
+    background: rgba(255, 255, 255, 0.712);
+    padding: 12px;
+    font-size: 20px;
     border: 1px solid white;
     border-radius: 22px;
 }

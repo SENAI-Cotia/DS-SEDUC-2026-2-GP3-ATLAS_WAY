@@ -10,6 +10,13 @@ body {
   color: #3A1238;
 }
 
+#botao {
+    text-align: center;
+    border-radius: 12px;
+    width: 170px;
+    padding: 7px;
+    background: #AEE4E8;
+}
 
 img {
     width: 150px;
@@ -30,7 +37,7 @@ img {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:675px ;
+    margin-left:575px ;
     
 
 }
@@ -110,7 +117,7 @@ main h2 {
 
 
 .filtros button:hover {
-  background-color: #3A1238;
+  background-color: #884485;
   color: #ffffff;
 }
 

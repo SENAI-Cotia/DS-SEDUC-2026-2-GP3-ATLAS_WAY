@@ -16,8 +16,13 @@ img {
 
 }
 
-a {
+.nav a {
   margin-right: auto;
+  color: #40133F;
+  text-decoration: none;
+}
+
+.caixaGG a {
   color: #ffffff;
   text-decoration: none;
 }
@@ -62,7 +67,7 @@ i {
 
 
 body img {
-  margin-bottom: 15px;
+  margin-bottom: 10px;
 }
 
 .container {
@@ -128,6 +133,13 @@ label {
 }
 
 input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d5c6e0;
+  border-radius: 8px;
+}
+
+input[type="number"] {
   width: 100%;
   padding: 10px;
   border: 1px solid #d5c6e0;

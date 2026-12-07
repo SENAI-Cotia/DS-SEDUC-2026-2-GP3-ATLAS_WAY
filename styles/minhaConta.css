@@ -22,7 +22,6 @@ body {
 
 img {
     width: 150px;
-
 }
 
 a {
@@ -35,7 +34,7 @@ a {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:675px ;
+    margin-left:575px ;
 }
 
 #text {
@@ -128,15 +127,6 @@ i {
 
 .acoes-topo {
     gap: 10px;
-}
-
-.icone-topo {
-    width: 32px;
-    height: 32px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    font-size: 18px;
 }
 
 .boas-vindas {

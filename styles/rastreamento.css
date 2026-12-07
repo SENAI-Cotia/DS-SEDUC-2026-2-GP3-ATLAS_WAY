@@ -25,11 +25,12 @@ nav {
 .nav {
     margin-left: auto;
 }
+
 #icon {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:675px ;
+    margin-left:600px ;
     
 
 }

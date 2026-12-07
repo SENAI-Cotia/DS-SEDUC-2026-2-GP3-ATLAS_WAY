@@ -36,6 +36,11 @@ section {
     max-width: 600px;
 }
 
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
 h1 {
     color: #40113f;
     font-size: 25px;
