@@ -1,0 +1,284 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    color: #351333;
+    background: #ffffff;
+    font-family: Poppins, Arial, sans-serif;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 10px 24px;
+    border-bottom: 1px solid #d7c6df;
+}
+
+.logo img {
+    display: block;
+    width: 105px;
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.navegacao a {
+    color: #351333;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.navegacao .atual {
+    padding: 5px 10px;
+    border-radius: 12px;
+    background: #aee4e8;
+}
+
+.busca {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    padding: 4px 8px;
+    border: 1px solid #bca8c5;
+    border-radius: 14px;
+}
+
+.busca input {
+    width: 115px;
+    border: 0;
+    outline: 0;
+}
+
+.busca button {
+    border: 0;
+    background: transparent;
+    color: #351333;
+    cursor: pointer;
+}
+
+.atalhos {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.atalhos a {
+    color: #351333;
+    text-decoration: none;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.ajuda {
+    padding: 20px 16px;
+    background: #fde9e5;
+    text-align: center;
+}
+
+.ajuda h1 {
+    margin-bottom: 5px;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.ajuda h1 span {
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: #aee4e8;
+}
+
+.ajuda p {
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.busca-ajuda {
+    display: flex;
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+    border: 1px solid #bca8c5;
+    border-radius: 5px;
+    background: #ffffff;
+}
+
+.busca-ajuda input {
+    flex: 1;
+    min-width: 0;
+    padding: 8px;
+    border: 0;
+    background: transparent;
+    outline: 0;
+}
+
+.busca-ajuda button {
+    padding: 0 10px;
+    border: 0;
+    background: transparent;
+    color: #351333;
+    cursor: pointer;
+}
+
+.assuntos,
+.perguntas {
+    padding: 18px 4%;
+}
+
+.assuntos h2,
+.perguntas h2 {
+    margin-bottom: 12px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.grade-assuntos {
+    display: flex;
+    gap: 14px;
+}
+
+.card-assunto {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #bca8c5;
+    border-radius: 8px;
+}
+
+.assunto-rosa {
+    background: #f8dce2;
+}
+
+.assunto-azul {
+    background: #b7e5e8;
+}
+
+.assunto-lilas {
+    background: #d9c8e3;
+}
+
+.card-assunto h3,
+.pergunta h3 {
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.card-assunto p,
+.pergunta p {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.perguntas {
+    padding-top: 0;
+}
+
+.lista-perguntas {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pergunta {
+    padding: 10px 12px;
+    border: 1px solid #d7c6df;
+    border-radius: 8px;
+}
+
+.contato {
+    padding: 14px 16px 20px;
+    background: #e8d5eb;
+    text-align: center;
+}
+
+.contato h2 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.opcoes-contato {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.card-contato {
+    width: 100%;
+    max-width: 220px;
+    padding: 12px;
+    border: 1px solid #bca8c5;
+    border-radius: 8px;
+    background: #ffffff;
+    text-align: left;
+}
+
+.card-contato h3 {
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.card-contato p {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    .cabecalho {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 10px 14px;
+    }
+
+    .logo img {
+        width: 90px;
+    }
+
+    .navegacao {
+        gap: 10px;
+    }
+
+    .navegacao a {
+        font-size: 12px;
+    }
+
+    .busca {
+        order: 1;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .busca input {
+        flex: 1;
+        width: auto;
+    }
+
+    .atalhos {
+        margin-left: auto;
+    }
+
+    .grade-assuntos {
+        flex-direction: column;
+    }
+
+    .opcoes-contato {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-contato {
+        max-width: 300px;
+    }
+}

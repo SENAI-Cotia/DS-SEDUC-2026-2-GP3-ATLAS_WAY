@@ -1,6 +1,11 @@
 * {
     margin: 0;
     padding: 0;
+    font-family: "poppins", sans-serif
+}
+
+body {
+    font-size: 13px;
 }
 
 img {
@@ -9,23 +14,25 @@ img {
 }
 
 a {
-    text-decoration: none;
-
+    margin-right: auto;
+  color: #3A1238;
+  text-decoration: none;
 }
 
 #icon {
+    width: 90px;
     display: flex;
     align-items: center;
-    margin-left:375px ;
-    gap: 10px;
+    margin-left:575px ;
+    
 
 }
 
 #text {
     display: flex;
     align-items: center;
-    gap: 50px;
-    margin-left: 170px;
+    gap: 45px;
+    margin-left: 470px;
 
 }
 
@@ -39,12 +46,28 @@ input {
 nav {
     padding: 5px;
     display: flex;
-    gap: 30px;
+    gap: 20px;
     border-bottom: 2px solid #D0C3DF ;
-    
     align-items: center;
-    
+}
 
+.nav {
+    margin-left: auto;
+}
+
+i {
+    background: rgba(255, 255, 255, 0.712);
+    padding: 12px;
+    border: 1px solid white;
+    border-radius: 22px;
+}
+
+.cards i {
+    background: rgba(255, 255, 255, 0.712);
+    padding: 12px;
+    font-size: 20px;
+    border: 1px solid white;
+    border-radius: 22px;
 }
 
 .cards {
@@ -52,6 +75,8 @@ nav {
     gap: 45px;
     flex-wrap: wrap;
     margin: 70px;
+    max-width: 1200px;
+    margin-left: 420px;    
 }
 
 .Acessórios, .casa, .Comida, .Eletrônicos, .Maquiagem, .pets, .skincare, .Navegue {
@@ -65,8 +90,6 @@ nav {
 .skincare, .Eletrônicos, .Comida {
     background: #FDE8E5;
     border: 2px solid #3A1238;
-    
-    
 }
 
 .Maquiagem, .pets {
@@ -79,6 +102,13 @@ nav {
     background: #AEE4E8;
     border: 2px solid #3A1238;
     
+}
+
+.Navegue i {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+
 }
 
 .Navegue {
