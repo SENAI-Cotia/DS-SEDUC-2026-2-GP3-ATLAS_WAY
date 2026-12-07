@@ -4,33 +4,38 @@ body {
 
 img {
     width: 150px;
-
 }
 
 a {
-    margin-right: auto;
-  color: #3A1238;
+  margin-right: auto;
+  color: #3a1238;
   text-decoration: none;
+}
+
+#botao {
+    padding: 8px;
+    border-radius: 100%;
+    background: #AEE4E8;
 }
 
 #icon {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:600px ;
-    
-
+    margin-left:auto ;
+    margin-right: 220px;
 }
+
 
 #text {
     display: flex;
     align-items: center;
     gap: 45px;
-    margin-left: 470px;
+    margin-left: 600px;
 
 }
 
-.nav input {
+input {
     text-align: center;
     border-radius: 6px;
     padding: 6px;
@@ -38,15 +43,16 @@ a {
 }
 
 nav {
+  background: #ffffff;
     padding: 5px;
     display: flex;
     gap: 20px;
-    border-bottom: 2px solid #D0C3DF ;
     align-items: center;
 }
 
-.nav {
-    margin-left: auto;
+header {
+    border-bottom: 2px solid #D0C3DF;
+
 }
 
 i {
@@ -60,6 +66,13 @@ i {
     padding: 6px;
     border-radius: 50%;
     background: #aee4e8;
+}
+
+
+#botao {
+    padding: 8px;
+    border-radius: 100%;
+    background: #AEE4E8;
 }
 
 main {
@@ -134,6 +147,10 @@ main h1 {
     padding: 16px;
     border-radius: 8px;
     background: #fde1e6;
+}
+
+.resumo a {
+    color: #ffffff;
 }
 
 .resumo h2 {

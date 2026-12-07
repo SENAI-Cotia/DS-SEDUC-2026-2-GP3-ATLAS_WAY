@@ -4,42 +4,8 @@ body {
     font-family: 'Poppins', sans-serif;
 }
 
-
-
-.logo {
-    width: 95px;
-}
-
-.aba {
-    padding: 5px 12px;
-    border-radius: 14px;
-    background: #aee4e8;
-    color: #351333;
-    font-size: 18px;
-    text-decoration: none;
-}
-
-
-
-.icones {
-    align-items: center;
-    gap: 8px;
-    margin-left: auto;
-}
-
-.icones a {
-    color: #351333;
-    font-size: 14px;
-    text-decoration: none;
-}
-
-.ferramentas {
-    border: 1PX solid red;
-}
-
 img {
     width: 150px;
-
 }
 
 a {
@@ -52,16 +18,15 @@ a {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:675px ;
-    
-
+    margin-left:auto ;
+    margin-right:320px ;
 }
 
 #text {
     display: flex;
     align-items: center;
     gap: 45px;
-    margin-left: 470px;
+    margin-left: auto;
 
 }
 
@@ -72,7 +37,7 @@ input {
     border: 2px solid #D0C3DF;
 }
 
-nav {
+.nav nav {
     padding: 5px;
     display: flex;
     gap: 20px;
@@ -82,9 +47,10 @@ nav {
 
 .nav {
     margin-left: auto;
+    margin-bottom: 25px;
 }
 
-i {
+.nav i {
     background: rgba(255, 255, 255, 0.712);
     padding: 12px;
     border: 1px solid white;
@@ -108,12 +74,6 @@ i {
     outline: 0;
 }
 
-main {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 22px 8px;
-}
-
 .primeira-linha {
    align-items: flex-start;
     gap: 100px;
@@ -123,38 +83,35 @@ main {
     width: 428px;
     height: 140px;
 }
-.h3.seguranca {
-    font-size: 16px;
-}
-.menu {
-    width: 120px;
-    text-align: left;
-    flex-shrink: 0;
-}
 
-.menu ul {
-    margin: 0;
-    padding-left: 80px;
-    margin-left: -190px;
-}
-
-.menu li {
-   margin-bottom: 11px;
-    font-size: 18px;
-}
-
-.menu a {
-    color: #351333;
-    text-decoration: none;
-}
-
-.menu .selecionado {
+.selecionado {
     padding: 4px;
     border-radius: 12px;
     background: #aee4e8;
 }
 
-section {
+.menu {
+    font-size: 22px;
+    display: flex;
+    max-width: 325px;
+}
+
+.confg {
+    width: 225px;
+}
+
+#botao {
+    padding: 8px;
+    border-radius: 100%;
+    background: #AEE4E8;
+}
+
+.pagina {
+    display: flex;
+    max-width: 1220px;
+}
+
+.seguranca, .notificacoes, .preferencias, .privacidade {
     margin-bottom: 0;
     padding: 12px;
     border: 1px solid #bca8c5;
@@ -162,12 +119,12 @@ section {
 }
 
 .seguranca {
+    width: 675px;
     flex: 1;
     padding: 10px;
     background: #fdebe5;
-    margin-right: 50px;
-    max-width: 400px;
-    margin: 0 auto
+    margin-left: 120px;
+    margin-right: 420px;
     
 }
 
@@ -187,6 +144,11 @@ section {
 .notificacoes {
     margin: 37px 27px 13px 41px;
     background: white;
+}
+
+.painel {
+    margin-left: 120px;
+    max-width: 1500px;
 }
 
 .preferencias {

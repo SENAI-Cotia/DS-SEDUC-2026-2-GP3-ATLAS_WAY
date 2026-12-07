@@ -13,15 +13,22 @@ body {
 }
 
 a {
+    color: #2e0f3a;
     text-decoration: none;
 }
 
 #icon {
-    gap:10px;
+    gap:30px;
     display: flex;
     align-items: center;
     margin-left:auto;
-    margin-right: 30px;
+    margin-right: 120px;
+}
+
+#botao {
+    padding: 8px;
+    border-radius: 100%;
+    background: #AEE4E8;
 }
 
 #text {

@@ -31,14 +31,15 @@ img {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:675px ;
+    margin-left:auto ;
+    margin-right: 120px;
 }
 
 #text {
     display: flex;
     align-items: center;
     gap: 45px;
-    margin-left: 600px;
+    margin-left: 525px;
 
 }
 

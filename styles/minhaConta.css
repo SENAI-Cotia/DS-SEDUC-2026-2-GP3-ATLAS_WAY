@@ -30,6 +30,12 @@ a {
   text-decoration: none;
 }
 
+#botao {
+    padding: 8px;
+    border-radius: 100%;
+    background: #AEE4E8;
+}
+
 #icon {
     width: 90px;
     display: flex;
@@ -227,7 +233,6 @@ i {
 .secao-pedidos > h2 {
     margin-bottom: 10px;
     font-size: 16px;
-    font-weight: 600;
 }
 
 .pedido {
