@@ -40,15 +40,16 @@ a {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:575px ;
+    margin-left:275px ;
+    margin-right: 240px;
 }
 
 #text {
+    width: 420px;
     display: flex;
     align-items: center;
     gap: 45px;
-    margin-left: 600px;
-
+    margin-left: 325px;
 }
 
 input {
