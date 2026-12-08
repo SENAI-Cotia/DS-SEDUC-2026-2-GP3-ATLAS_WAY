@@ -27,21 +27,18 @@ nav {
 }
 
 #icon {
-    width: 90px;
     display: flex;
     align-items: center;
-    margin-left:600px ;
-    
-
+    margin-left:auto;
 }
 
 #text {
     display: flex;
     align-items: center;
     gap: 45px;
-    margin-left: 470px;
-
+    margin-left: 400px;
 }
+
 
 input {
     text-align: center;
@@ -62,10 +59,9 @@ i {
     .funciona {
         background: #FDEBE5;
         padding: 35px;
-        max-width: 1000px;
         margin: 20px auto;
         border-radius: 15px;
-        box-sizing: border-box;
+        
     }
 
     .funciona h2 {
@@ -82,11 +78,12 @@ i {
     }
 
     .imaRastreio img {
-        margin-left: 600px;
-        width: 700px;
+        margin-right: auto;
+        margin-left: 120px;
+        width: 800px;
     }
     .imaRastreio {
-        max-width: 2000px;
+        max-width: 1100px;
         margin: auto;
     }
 
