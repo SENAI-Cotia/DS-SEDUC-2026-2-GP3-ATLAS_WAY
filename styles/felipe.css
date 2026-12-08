@@ -19,15 +19,14 @@ a {
     display: flex;
     align-items: center;
     margin-left:auto ;
-    margin-right:320px ;
+    margin-right: 240px;
 }
 
 #text {
     display: flex;
     align-items: center;
     gap: 45px;
-    margin-left: auto;
-
+    margin-left: 325px;
 }
 
 input {
@@ -108,7 +107,7 @@ input {
 
 .pagina {
     display: flex;
-    max-width: 1220px;
+    max-width: 1200px;
 }
 
 .seguranca, .notificacoes, .preferencias, .privacidade {
@@ -147,8 +146,8 @@ input {
 }
 
 .painel {
-    margin-left: 120px;
-    max-width: 1500px;
+    margin-left: 70px;
+    max-width: 1000px;
 }
 
 .preferencias {

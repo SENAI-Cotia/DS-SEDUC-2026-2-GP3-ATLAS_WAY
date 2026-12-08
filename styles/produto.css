@@ -33,22 +33,22 @@ img {
   text-decoration: none ;
   color: #ffffff;
 }
+
 #icon {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:575px ;
-    
-
+    margin-left:auto ;
+    margin-right: 240px;
 }
 
 #text {
     display: flex;
     align-items: center;
     gap: 45px;
-    margin-left: 400px;
-
+    margin-left: 325px;
 }
+
 
 input {
     text-align: center;
