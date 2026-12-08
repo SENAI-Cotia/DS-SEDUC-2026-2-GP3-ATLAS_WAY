@@ -132,6 +132,11 @@ h1 {
   margin-bottom: 10px;
 }
 
+.partedecima input {
+    width: 320px;
+    text-align: start   ;
+}
+
 img.rosa {
   background-color: #f9d8d8;
 }
