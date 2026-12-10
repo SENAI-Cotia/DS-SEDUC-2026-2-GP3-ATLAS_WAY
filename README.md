@@ -18,4 +18,4 @@
 - Jackeline Almeida
 - Julia Stefano
 - Maria Luiza Rocha 
-- Victor dos Sanros
+- Victor dos Santos
