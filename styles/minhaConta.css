@@ -71,6 +71,12 @@ i {
     border: 1px solid white;
     border-radius: 22px;
 }
+#botao {
+    margin-left: 5px;
+    padding: 8px;
+    border-radius: 100%;
+    background: #AEE4E8;
+}
 
 
 
