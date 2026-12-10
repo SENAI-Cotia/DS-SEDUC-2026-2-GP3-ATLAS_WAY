@@ -59,8 +59,7 @@ nav {
     display: flex;
     width: 375px;   
     max-width: 225px;
-    
-    border: 1px solid rebeccapurple;
+    margin-left: 25px;   
 }
 
 #grande {
@@ -70,11 +69,8 @@ nav {
 }
 
 .blocoUm {
-        border-bottom: 2px solid #D0C3DF ;
-
-    margin-left: 20px;
     margin-right: 20px;
-    max-width: 900px;
+    width: 770px;
     margin-top: 40px;
 }
 
@@ -221,7 +217,7 @@ td {
 
 .blocoDois {
     margin-top: 40px;
-    width: 420px;
+    width: 310px;
 }
 
 .grafico {
