@@ -1,7 +1,7 @@
-# AtlasWay
+# AtlasWay 🛬 
 ## Um site de de entrega focado em exportação asiática
 
-*kakakakakkakakka*
+*Uma  loja virtual focada  em produtos de exportação, onde os produtos que estão expostos não são de fácil acesso nacionalmente! *
 
 ## Tecnologias 
 - HTML
