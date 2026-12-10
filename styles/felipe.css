@@ -112,20 +112,20 @@ input {
 }
 
 .seguranca, .notificacoes, .preferencias, .privacidade {
-    margin-bottom: 0;
+    margin-bottom: -28px;
     padding: 12px;
     border: 1px solid #bca8c5;
     border-radius: 9px;
+
 }
 
 .seguranca {
-    width: 675px;
+    width: 667px;
     flex: 1;
-    padding: 10px;
+    padding: 8px;
     background: #fdebe5;
-    margin-left: 120px;
+    margin-left: 250px;
     margin-right: 420px;
-    
 }
 
 .seguranca h2 {
@@ -148,7 +148,7 @@ input {
 
 .painel {
     margin-left: 70px;
-    max-width: 1000px;
+    max-width: 965px;
 }
 
 .preferencias {
