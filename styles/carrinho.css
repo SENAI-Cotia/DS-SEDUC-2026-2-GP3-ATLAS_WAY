@@ -1,0 +1,267 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    font-size: 13px;
+}
+
+img {
+    width: 150px;
+}
+
+a {
+  margin-right: auto;
+  color: #3a1238;
+  text-decoration: none;
+}
+
+#botao {
+    padding: 8px;
+    border-radius: 100%;
+    background: #AEE4E8;
+}
+
+#icon {
+    width: 90px;
+    display: flex;
+    align-items: center;
+    margin-left:auto ;
+    margin-right: 240px;
+}
+
+#text {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-left: 325px;
+}
+
+input {
+    text-align: center;
+    border-radius: 6px;
+    padding: 6px;
+    border: 2px solid #D0C3DF;
+}
+
+nav {
+  background: #ffffff;
+    padding: 5px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+header {
+    border-bottom: 2px solid #D0C3DF;
+
+}
+
+i {
+    background: rgba(255, 255, 255, 0.712);
+    padding: 12px;
+    border: 1px solid white;
+    border-radius: 22px;
+}
+
+.carrinho-icone {
+    padding: 6px;
+    border-radius: 50%;
+    background: #aee4e8;
+}
+
+
+#botao {
+    padding: 8px;
+    border-radius: 100%;
+    background: #AEE4E8;
+}
+
+main {
+    padding: 24px;
+}
+
+main h1 {
+    margin: 0 0 16px;
+    font-size: 24px;
+}
+
+.conteudo {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.produtos {
+    flex: 1;
+    min-width: 0;
+}
+
+.produto {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid #bca8c5;
+}
+
+.produto img {
+    width: 76px;
+    height: 76px;
+    object-fit: contain;
+    border: 1px solid #bca8c5;
+    border-radius: 6px;
+    background: #fde1e6;
+}
+
+.descricao {
+    flex: 1;
+}
+
+.produto h2 {
+    margin: 0 0 6px;
+    font-size: 16px;
+}
+
+.produto p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.quantidade {
+    display: flex;
+    gap: 10px;
+    padding: 5px 9px;
+    border: 1px solid #bca8c5;
+    border-radius: 14px;
+    font-size: 12px;
+}
+
+.produto strong {
+    min-width: 75px;
+    text-align: right;
+    font-size: 13px;
+}
+
+.resumo {
+    width: 280px;
+    padding: 16px;
+    border-radius: 8px;
+    background: #fde1e6;
+}
+
+.resumo a {
+    color: #ffffff;
+}
+
+.resumo h2 {
+    margin: 0 0 14px;
+    font-size: 18px;
+}
+
+.resumo p {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.resumo .total {
+    padding-top: 10px;
+    border-top: 1px solid #bca8c5;
+    font-size: 16px;
+}
+
+.resumo input {
+    width: 90%;
+    margin-top: 6px;
+    padding: 8px;
+    border: 1px solid #bca8c5;
+    border-radius: 4px;
+}
+
+.finalizar {
+    width: 100%;
+    margin-top: 10px;
+    padding: 9px;
+    border: 0;
+    border-radius: 4px;
+    background: #351333;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .topo {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 10px 14px;
+    }
+
+    .logo {
+        width: 90px;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .icones {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .busca {
+        flex: 1;
+    }
+
+    .busca input {
+        width: 100%;
+    }
+
+    main {
+        padding: 18px 14px;
+    }
+
+    .conteudo {
+        flex-direction: column;
+    }
+
+    .produtos,
+    .resumo {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+    .produto {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .produto img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .descricao {
+        min-width: calc(100% - 72px);
+    }
+
+    .produto p {
+        font-size: 12px;
+    }
+
+    .quantidade {
+        margin-left: 68px;
+    }
+}

@@ -21,6 +21,14 @@ img {
   text-decoration: none;
 }
 
+#botao {
+    text-align: center;
+    border-radius: 12px;
+    width: 170px;
+    padding: 7px;
+    background: #AEE4E8;
+}
+
  a {
   text-decoration: none ;
   color: #ffffff;
@@ -30,17 +38,15 @@ img {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:675px ;
-    
-
+    margin-left:auto ;
+    margin-right: 240px;
 }
 
 #text {
     display: flex;
     align-items: center;
     gap: 45px;
-    margin-left: 400px;
-
+    margin-left: 325px;
 }
 
 input {
@@ -114,7 +120,7 @@ main h2 {
 
 
 .filtros button:hover {
-  background-color: #3A1238;
+  background-color: #884485;
   color: #ffffff;
 }
 

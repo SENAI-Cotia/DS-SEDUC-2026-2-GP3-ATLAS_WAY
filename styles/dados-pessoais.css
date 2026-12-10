@@ -13,15 +13,37 @@ body {
 }
 
 a {
+    color: #2e0f3a;
     text-decoration: none;
 }
 
 #icon {
-    gap:10px;
+    width: 90px;
     display: flex;
     align-items: center;
     margin-left:auto;
-    margin-right: 30px;
+    margin-right: 240px;
+    gap: 10px;
+}
+
+#text {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-left: 325px;
+}
+
+#botao {
+    padding: 8px;
+    border-radius: 100%;
+    background: #AEE4E8;
+}
+
+.nav input {
+    text-align: center;
+    border-radius: 6px;
+    padding: 6px;
+    border: 2px solid #D0C3DF;
 }
 
 nav {
@@ -36,8 +58,9 @@ nav {
     font-size: 22px;
     display: flex;
     width: 375px;   
-    max-width: 375px;
-    margin-left: 25px; 
+    max-width: 225px;
+    
+    border: 1px solid rebeccapurple;
 }
 
 #grande {
@@ -47,6 +70,8 @@ nav {
 }
 
 .blocoUm {
+        border-bottom: 2px solid #D0C3DF ;
+
     margin-left: 20px;
     margin-right: 20px;
     max-width: 900px;
