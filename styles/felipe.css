@@ -95,8 +95,26 @@ input {
     max-width: 325px;
 }
 
-.confg {
-    width: 225px;
+.confg a {
+    border-bottom: 1px solid #cbbfe0;
+    
+}
+
+.confg nav {
+    font-size: 18px;
+    border: 1px solid none ;
+    width: 175px;
+    display: flex;
+    flex-wrap: wrap;
+    height: 375px;
+
+}
+    
+.configuracao {
+    font-size: 22px;
+    width: 375px;   
+    max-width: 225px;
+    margin-left: 25px;   
 }
 
 #botao {
