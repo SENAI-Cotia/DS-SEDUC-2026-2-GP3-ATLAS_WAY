@@ -8,18 +8,15 @@ body {
     color:#3A1238;
 }
 
-.nav img {
+img {
     width: 150px;
+
 }
 
-.nav a {
+a {
     margin-right: auto;
   color: #3A1238;
   text-decoration: none;
-}
-
-#id {
-    color: #ffffff;
 }
 
 #icon {
@@ -27,8 +24,8 @@ body {
     display: flex;
     align-items: center;
     margin-left:auto ;
+    gap: 15px;
     margin-right: 240px;
-    gap: 10px;
 }
 
 #text {
@@ -38,7 +35,7 @@ body {
     margin-left: 325px;
 }
 
- input {
+input {
     text-align: center;
     border-radius: 6px;
     padding: 6px;
@@ -48,9 +45,19 @@ body {
 nav {
     padding: 5px;
     display: flex;
-    gap: 30px;
+    gap: 20px;
     border-bottom: 2px solid #D0C3DF ;
     align-items: center;
+}
+
+
+
+.nav {
+    margin-left: auto;
+}
+
+#id {
+    color: #ffffff;
 }
 
 .cards button {
@@ -85,31 +92,11 @@ h1 {
     margin-right: 720px;  
 }
 
-.filtros {
-  display: flex;
-  gap: 12px;
-  margin-bottom: 35px;
-}
-
-.filtros button {
-  padding: 8px 18px;
-  border: 1px solid #3A1238;
-  background-color: #ffffff;
-  color: #3A1238;
-  border-radius: 12px;
-  font-weight: bold;
-}
-
-.filtros button:hover {
-  background-color: #884485;
-  color: #ffffff;
-}
-
 .secao {
   display: flex;
   flex-wrap: wrap;
-  max-width: 1400px;
-  margin-left: 120px;
+  max-width: 1300px;
+  margin-left: 200px;
   margin-right: auto;
   gap: 35px;
 }

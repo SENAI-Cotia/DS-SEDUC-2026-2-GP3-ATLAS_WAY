@@ -16,24 +16,25 @@ img {
 
 }
 
-a { 
+a {
+    margin-right: auto;
   color: #3A1238;
   text-decoration: none;
 }
 
 #icon {
+    width: 90px;
     display: flex;
     align-items: center;
-    margin-left:auto;
-    margin-right: 80px;
-
+    margin-left:auto ;
+    margin-right: 240px;
 }
 
 #text {
     display: flex;
     align-items: center;
     gap: 45px;
-    margin-left: 440px;
+    margin-left: 325px;
 }
 
 input {
@@ -47,9 +48,13 @@ nav {
     padding: 5px;
     display: flex;
     gap: 20px;
-    background: #ffffff;
     border-bottom: 2px solid #D0C3DF ;
     align-items: center;
+    background: #ffffff;
+}
+
+.nav {
+    margin-left: auto;
 }
 
 i {

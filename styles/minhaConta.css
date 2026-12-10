@@ -22,30 +22,24 @@ body {
 
 img {
     width: 150px;
+
 }
 
 a {
-  margin-right: auto;
-  color: #3a1238;
+    margin-right: auto;
+  color: #3A1238;
   text-decoration: none;
-}
-
-#botao {
-    padding: 8px;
-    border-radius: 100%;
-    background: #AEE4E8;
 }
 
 #icon {
     width: 90px;
     display: flex;
     align-items: center;
-    margin-left:275px ;
+    margin-left:auto ;
     margin-right: 240px;
 }
 
 #text {
-    width: 420px;
     display: flex;
     align-items: center;
     gap: 45px;
@@ -60,16 +54,15 @@ input {
 }
 
 nav {
-  background: #ffffff;
     padding: 5px;
     display: flex;
     gap: 20px;
+    border-bottom: 2px solid #D0C3DF ;
     align-items: center;
 }
 
-header {
-    border-bottom: 2px solid #D0C3DF;
-    
+.nav {
+    margin-left: auto;
 }
 
 i {
