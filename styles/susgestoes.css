@@ -12,28 +12,35 @@ body {
     width: 150px;
 }
 
-a {
-    text-decoration: none;
+.nav a {
+    margin-right: auto;
+  color: #3A1238;
+  text-decoration: none;
+}
+
+#id {
+    color: #ffffff;
 }
 
 #icon {
+    width: 90px;
     display: flex;
     align-items: center;
-    margin-left:650px ;
+    margin-left:auto ;
+    margin-right: 240px;
     gap: 10px;
 }
 
 #text {
     display: flex;
     align-items: center;
-    gap: 80px;
-    margin-left: 620px;
+    gap: 45px;
+    margin-left: 325px;
 }
 
-input {
-    height: 30px;
-    width: 420px;
-    border-radius: 9px;
+ input {
+    text-align: center;
+    border-radius: 6px;
     padding: 6px;
     border: 2px solid #D0C3DF;
 }
@@ -58,7 +65,7 @@ nav {
 #botaonav {
     text-align: center;
     border-radius: 12px;
-    width: 90px;
+    width: 140px;
     padding: 7px;
     background: #AEE4E8;
 }
@@ -70,16 +77,7 @@ button {
     height: 35px;
     border: 0;
     color: #ffffff;
-    background: #6F1577;
-}
-
-.cards {
-    max-width: 1100px;
-    display:flex;
-    gap: 45px;
-    flex-wrap: wrap;
-    margin-left: 420px;
-
+    background: #3A1238;
 }
 
 h1 {
@@ -87,39 +85,93 @@ h1 {
     margin-right: 720px;  
 }
 
-.China, .Coreia, .Taiwan{
-    color: #3A1238;
-    height: 222px;
-    width: 200px;
-    border-radius: 7px;
-    font-size: 13px;
+.filtros {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 35px;
 }
 
-.Taiwan{
-    background: #FDE8E5;
-    border: 1px solid #D0C3DF;
+.filtros button {
+  padding: 8px 18px;
+  border: 1px solid #3A1238;
+  background-color: #ffffff;
+  color: #3A1238;
+  border-radius: 12px;
+  font-weight: bold;
 }
 
-.Taiwan img, .China img,.Coreia img {
-    height: 116px;
-    width: 120px;
-    margin-left: 30px;
+.filtros button:hover {
+  background-color: #884485;
+  color: #ffffff;
 }
 
-.Coreia {
-    background: #D0C3DF;
-    border: 1px solid #D0C3DF;
+.secao {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1400px;
+  margin-left: 120px;
+  margin-right: auto;
+  gap: 35px;
 }
 
-.China {
-    background: #AEE4E8;
-    border: 1px solid #D0C3DF;
+.buneco {
+  width: 250px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 1px solid #3A1238;    
+  padding: 15px;
+  text-align: center;
 }
 
-.pais {
-    color: #747373;
-    margin-bottom: 2px;
-    font-size: 10px;
+.buneco img {
+  width: 90%;
+  height: 160px;
+  object-fit: contain;
+  border-radius: 4px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.partedecima input {
+    width: 320px;
+    text-align: start   ;
+}
+
+img.rosa {
+  background-color: #f9d8d8;
+}
+
+img.roxa {
+  background-color: #d5c7e0;
+}
+
+img.azul {
+  background-color: #b4e2e5;
+}
+
+.buneco a { 
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.buneco h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.buneco p {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.buneco button {
+  width: 100%;
+  background-color: #3A1238;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-weight: bold;
 }
 
 .partedecima {
@@ -127,6 +179,7 @@ h1 {
     height: 420px;
     padding: 10px;
     margin-bottom: 50px;
+
 }
 
 #telao {
@@ -147,20 +200,20 @@ video {
     
 }
 
-
 .texto {
-    margin-right: 390px;
+    margin-right: auto;
     margin-bottom: 70px;
-    font-size: 25px;
+    font-size: 20px;
 }
 
 .texto h3 {
     font-weight: lighter;
-    font-size: 30px;
+    font-size: 15px;
     width: 820px;
 }
 
 .fimPagina a {
+    text-decoration: none;
     color: #3A1238;
 }
 

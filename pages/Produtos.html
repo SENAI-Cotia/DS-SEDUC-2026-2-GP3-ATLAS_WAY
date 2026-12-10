@@ -8,31 +8,34 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <link rel="stylesheet" href="../styles/produto.css">
 </head>
 <body>
 
   <header>
-    <a href="#">
-      <img src="../imgs/logo.png" alt="Atlasway Comércio Global">
-    </a>
-
-    <nav>
-      <a href="../pages/susgestoes.html">Sugestões</a>
-      <a href="#" class="ativo">Principais Produtos</a>
-    </nav>
-
-    <div>
-      <div>
-        <input type="text" placeholder="digite o Produto">
-      </div>
-      <div>
-                        <a href=""><i class="fa-regular fa-user"></i></a>
-                        <a href=""><i class="fa-solid fa-gear"></i></a>
-                <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
-      </div>
-    </div>
+    <div class="nav">
+            <nav> 
+                <img src="../imgl/img4.pnj.png" alt="" />
+                <div id="text">
+                    <a href="#" id="botao"><strong>Pagina inicial</strong></a>
+                    <a href="../pages/susgestoes.html" >Sugestões</a>
+                    <a href="../pages/secoes.html">Seções</a>
+                </div>
+                
+                <div id="icon">
+                    
+                   <input type="text"  placeholder="Digite a categoria" />
+                   <label for="text" ></label>
+                    <a href="../pages/minhaConta.html"><i class="fa-regular fa-user"></i></a>
+                    <a href="../pages/configuracoes.html"><i class="fa-solid fa-gear"></i></a>
+                   <a href="../pages/carrinho.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                </div>
+                
+            </nav>
+        </div>
   </header>
 
   <main>
@@ -40,8 +43,8 @@
 
     <div class="filtros">
       <button type="button" class="button-todos">Todos</button>
-      <button type="button" class="button-roxo">Acessórios</button>
-      <button type="button" class="maquiagem">Maquiagem</button>
+      <button type="button" class="button-roxo"><a href="../pages/Acessorios.html">Acessórios</a></button>
+      <button type="button" class="maquiagem"><a href="../pages/Maquiagem.html">Maquiagem</a></button>
     </div>
 
     <section class="secao">
@@ -51,7 +54,7 @@
           <div>
             <h3>Pads de Tônico</h3>
             <p>R$ 189,90</p>
-            <button type="button">Adicionar ao carrinho</button>
+            <button type="button"><a href="../pages/descrição.html">Adicionar ao carrinho</a></button>
           </div>
         </div>
 
