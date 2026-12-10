@@ -29,6 +29,11 @@ img {
     text-decoration-color: #7c2575;
 }
 
+#botao {
+    text-decoration: none;
+    color: #ffffff;
+}
+
 header {
     width: 68%;
     height: 100vh;

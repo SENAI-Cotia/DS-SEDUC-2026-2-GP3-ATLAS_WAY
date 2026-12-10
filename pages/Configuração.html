@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações - Atlasway</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/felipe.css">
+</head>
+<body>
+    <header>
+        <img class="logo" src="../img/logo.png" alt="Logo Atlasway">
+        <a class="aba" href="#">Configuração</a>
+
+        <div class="icones">
+            <label class="busca">
+                <span>⌕</span>
+                <input type="text" placeholder="Digite o produto" aria-label="Digite o produto">
+            </label>
+            <a href="#" aria-label="Configurações">⚙</a>
+            <a href="#" aria-label="Minha conta">👤</a>
+            <a href="#" aria-label="Carrinho">🛒</a>
+        </div>
+    </header>
+
+    <main>
+        <nav class="menu">
+                <ul>
+                    <li><a class="selecionado" href="#">Configuração</a></li>
+                    <li><a href="dados-pessoais.html">Dados pessoais</a></li>
+                    <li><a href="#">Sair</a></li>
+                </ul>
+            </nav>
+        <div class="primeira-linha">
+            
+
+            <section class="seguranca">
+                <h2>Segurança</h2>
+                <div class="linha">
+                    <div>
+                        <h3>Senha</h3>
+                        <p>Última alteração há 3 meses</p>
+                    </div>
+                    <button type="button">Alterar senha</button>
+                </div>
+                <div class="linha">
+                    <div>
+                        <h3>Verificação em duas etapas</h3>
+                        <p>Mais proteção para login</p>
+                    </div>
+                    <label class="interruptor">
+                        <input type="checkbox" checked aria-label="Verificação em duas etapas">
+                        <span></span>
+                    </label>
+                </div>
+            </section>
+        </div>
+
+        <section class="notificacoes">
+            <h2>Notificação</h2>
+            <div class="linha">
+                <div><h3>Atualizações do pedido</h3><p>Envio, trânsito e entrega</p></div>
+                <label class="interruptor"><input type="checkbox" checked aria-label="Atualizações do pedido"><span></span></label>
+            </div>
+            <div class="linha">
+                <div><h3>Promoções e cupons</h3><p>Ofertas exclusivas por e-mail</p></div>
+                <label class="interruptor"><input type="checkbox" checked aria-label="Promoções e cupons"><span></span></label>
+            </div>
+            <div class="linha">
+                <div><h3>Lançamentos</h3><p>Novidades das seções que você curte</p></div>
+                <label class="interruptor"><input type="checkbox" checked aria-label="Lançamentos"><span></span></label>
+            </div>
+            <div class="linha">
+                <div><h3>Avisos por WhatsApp</h3><p>Receba o rastreio no celular</p></div>
+                <label class="interruptor"><input type="checkbox" checked aria-label="Avisos por WhatsApp"><span></span></label>
+            </div>
+        </section>
+
+        <section class="preferencias">
+            <h2>Preferências</h2>
+            <div class="linha">
+                <span>Idioma</span>
+                <label><input type="checkbox"> Português (Brasil)</label>
+            </div>
+            <div class="linha">
+                <span>Moeda</span>
+                <label><input type="checkbox" checked> Real (R$)</label>
+            </div>
+            <div class="linha">
+                <span>Tema do site</span>
+                <div class="temas">
+                    <button type="button">Claro</button>
+                    <button type="button">Escuro</button>
+                    <button type="button">Auto</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="privacidade">
+            <h2>Privacidade</h2>
+            <div class="linha">
+                <div>
+                    <h3>Recomendações personalizadas</h3>
+                    <p>Usar meu histórico para sugerir produtos</p>
+                </div>
+                <label class="interruptor">
+                    <input type="checkbox" checked aria-label="Recomendações personalizadas">
+                    <span></span>
+                </label>
+            </div>
+            <div class="linha">
+                <div>
+                    <h3>Meus dados</h3>
+                    <p>Baixe uma cópia dos seus dados</p>
+                </div>
+                <button type="button">Baixar todos</button>
+            </div>
+        </section>
+
+        <div class="botoes">
+            <button type="button">Cancelar</button>
+            <button class="salvar" type="button">Salvar alterações</button>
+        </div>
+    </main>
+</body>
+</html>

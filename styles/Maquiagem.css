@@ -10,65 +10,79 @@ body {
   color: #3A1238;
 }
 
+img {
+    width: 150px;
 
-header {
-  background-color: #ffffff;
-  padding: 15px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 2px solid #d0c3df;
 }
 
-header a {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
+.nav a,.filtros a {
+    margin-right: auto;
   color: #3A1238;
+  text-decoration: none;
 }
+
+#botao {
+    text-align: center;
+    border-radius: 12px;
+    width: 170px;
+    padding: 7px;
+    background: #AEE4E8;
+}
+
+ a {
+  text-decoration: none ;
+  color: #ffffff;
+}
+
+#icon {
+    width: 90px;
+    display: flex;
+    align-items: center;
+    margin-left:auto ;
+    margin-right: 240px;
+}
+
+#text {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-left: 325px;
+}
+
+input {
+    text-align: center;
+    border-radius: 6px;
+    padding: 6px;
+    border: 2px solid #D0C3DF;
+}
+
+nav {
+    padding: 5px;
+    display: flex;
+    gap: 20px;
+    border-bottom: 2px solid #D0C3DF ;
+    align-items: center;
+}
+
+.nav {
+    margin-left: auto;
+}
+
+i {
+    background: rgba(255, 255, 255, 0.712);
+    padding: 12px;
+    border: 1px solid white;
+    border-radius: 22px;
+}
+
+
+
 
 .filtros .maquiagem{
     background-color: #3A1238;
     color: #ffffff;
 }
 
-header img {
-  width: 350px; 
-  height: auto;
-  object-fit: contain;
-}
-
-
-header nav {
-  display: flex;
-  gap: 25px;
-}
-
-header nav a {
-  text-decoration: none;
-  color: #3A1238;
-  font-weight: bold;
-  padding: 8px 16px;
-  border-radius: 12px;
-}
-
-header nav a.ativo {
-  background-color: #b5e3e8;
-}
-
-
-header div {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-}
-
-header input {
-  padding: 8px 12px;
-  border: 1px solid #8c6d8b;
-  border-radius: 8px;
-}
 
 button {
   border: 0;
@@ -106,7 +120,7 @@ main h2 {
 
 
 .filtros button:hover {
-  background-color: #3A1238;
+  background-color: #884485;
   color: #ffffff;
 }
 

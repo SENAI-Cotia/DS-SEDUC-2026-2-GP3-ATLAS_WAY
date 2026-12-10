@@ -1,34 +1,67 @@
 body {
-    margin: 0 auto;
-    padding: 20px 40px;
+    margin: 0;
+    padding: 0;
     font-family: "Poppins", sans-serif;
 }
 
-    img[alt="Imagem de rastreio"] {
-        display: block;
-        width: 100%;
-        max-width: 850px;
-        margin: 20px auto;
-    }
-    img[alt="Imagem da logo"] {
-        width: 180px;
-        display: block;
-        margin-bottom: 15px;
-    }
-    
-    hr {
-        border: none;
-        border-top: 1px solid #C8B6D8;
-        margin-bottom: 25px;
-    }
+img {
+     width: 120px;   
+}
+
+a {
+    margin-right: auto;
+  color: #3A1238;
+  text-decoration: none;
+}
+nav {
+    padding: 5px;
+    display: flex;
+    gap: 20px;
+    border-bottom: 2px solid #D0C3DF ;
+    align-items: center;
+}
+        
+
+.nav {
+    margin-left: auto;
+}
+
+#icon {
+    display: flex;
+    align-items: center;
+    margin-left:auto;
+}
+
+#text {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-left: 400px;
+}
+
+
+input {
+    text-align: center;
+    border-radius: 6px;
+    padding: 6px;
+    border: 2px solid #D0C3DF;
+}
+
+
+i {
+    background: rgba(255, 255, 255, 0.712);
+    padding: 12px;
+    border: 1px solid white;
+    border-radius: 22px;
+}
+
 
     .funciona {
         background: #FDEBE5;
         padding: 35px;
-        max-width: 1100px;
         margin: 20px auto;
         border-radius: 15px;
-        box-sizing: border-box;
+        
     }
 
     .funciona h2 {
@@ -42,6 +75,16 @@ body {
         justify-content: space-between;
         text-align: center;
         position: relative;
+    }
+
+    .imaRastreio img {
+        margin-right: auto;
+        margin-left: 120px;
+        width: 800px;
+    }
+    .imaRastreio {
+        max-width: 1100px;
+        margin: auto;
     }
 
     .etapas::before {
