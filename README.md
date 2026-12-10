@@ -1,7 +1,7 @@
 # AtlasWay 🛬 
 ## Um site de de entrega focado em exportação asiática
 
-*Uma  loja virtual focada  em produtos de exportação, onde os produtos que estão expostos não são de fácil acesso nacionalmente! *
+ *Uma  loja virtual focada  em produtos de exportação, onde os produtos que estão expostos não são de fácil acesso nacionalmente!*
 
 ## Tecnologias 
 - HTML
